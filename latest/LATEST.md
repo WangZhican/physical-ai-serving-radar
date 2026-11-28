@@ -2,7 +2,7 @@
 
 - Research checkpoint: **2026-11-29 06:00 CST**
 - Latest substantive research update: **2026-11-29T07:34:20+08:00** (manifest reconciliation audit and first-party named-candidate recheck; no promotion)
-- Latest operational observation: **2026-11-29T07:34:20+08:00**
+- Latest operational observation: **2026-11-29T07:37:44+08:00**
 - Status: **PARTIAL_COVERAGE_IN_PROGRESS**
 - Coverage: rolling 24h **NOT_COVERED**; rolling 168h **PASS_SOURCE_CENSUS_ONLY**; main-trunk neighborhood **SEARCHED_NOT_COVERED** (46/46 queries passed; search is not coverage).
 - Candidate review: 20/20 abstracts adjudicated (0 CORE_SYS, 13 SYS_ALG_BOUNDARY, 3 SYSTEMS_ADJACENT, 4 REJECT); 283 high-signal records remain unclassified. KerColle has no author-linked repository in the inspected sources; StreamingWAM arXiv:2610.15585 has a verified MIT repository; HarnessPAI declares MIT in pyproject.toml but its root LICENSE is missing. All three remain unpromoted.

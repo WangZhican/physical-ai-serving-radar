@@ -1,6 +1,6 @@
 {
   "checkpoint_id": "PHYSICAL_AI_SERVING_20261129_0600_CURRENT_RUNcd6d8ed9_S20261128T220449Z",
-  "generated_beijing": "2026-11-29T07:34:20+08:00",
+  "generated_beijing": "2026-11-29T07:37:44+08:00",
   "run_id": "cd6d8ed9-f548-8321-9485-e198643185f3",
   "coverage": {
     "rolling_24h": {
@@ -398,14 +398,14 @@
     "remaining_high_signal_unclassified": 283,
     "formal_promotions": 0,
     "fulltext_required_before_promotion": true,
-    "next_fulltext_targets": [
-      "PrimeSim",
-      "FRED",
-      "EKR",
-      "Graph Anchors",
-      "GOLD-SLAM"
+    "next_fulltext_targets": [],
+    "decision_artifact": "daily/2026-11-29/SEMANTIC_DECISION_BATCH_0649_CURRENT_RUNcd6d8ed9_S20261128T220449Z.json",
+    "next_evidence_targets": [
+      "KerColle arXiv:2609.22335",
+      "StreamingWAM arXiv:2610.15585",
+      "HarnessPAI arXiv:2609.29166"
     ],
-    "decision_artifact": "daily/2026-11-29/SEMANTIC_DECISION_BATCH_0649_CURRENT_RUNcd6d8ed9_S20261128T220449Z.json"
+    "candidate_evidence_recheck_status": "RECHECKED_FIRST_PARTY_NO_PROMOTION"
   },
   "pdf_retry": {
     "attempted_at_beijing": "2026-11-29T06:48:45+08:00",
@@ -493,7 +493,7 @@
   "public_sync": {
     "status": "INCLUDED_IN_PUBLISH_COMMIT"
   },
-  "latest_operational_observation_beijing": "2026-11-29T07:34:20+08:00",
+  "latest_operational_observation_beijing": "2026-11-29T07:37:44+08:00",
   "manifest_reconciliation": {
     "status": "OPEN_RECONCILIATION_FRONTIER",
     "audit_mutated_manifests": false,

@@ -2,7 +2,7 @@
 
 - Research checkpoint: **2026-11-29 06:00 CST**
 - Latest substantive research update: **2026-11-29T07:34:20+08:00** (manifest and named-candidate evidence recheck; no promotion)
-- Latest operational observation: **2026-11-29T07:34:20+08:00**
+- Latest operational observation: **2026-11-29T07:37:44+08:00**
 - Overall status: **PARTIAL_COVERAGE_IN_PROGRESS**
 - Formal promotions: **0**; coverage closed: **false**.
 
@@ -33,8 +33,8 @@
 - All three remain FULLTEXT_VERIFIED_UNPROMOTED; formal promotions remain 0.
 
 ## Scheduler recovery observation
-- 07:00 CST trigger: fresh Run ID dbb48e9d-538c-832c-a82f-469c8ea6710b scheduled at 2026-11-28T23:00:00Z, started at 2026-11-28T23:01:03.497042Z; the same ID/start was returned by two consecutive registry peeks.
-- Three consecutive registry peeks returned the same new Run ID and started_at. The registry still reports **in_progress**, with no latest_result and no chat_ref. The pre-reconciliation lock snapshot named previous PID 1448287, which is no longer alive; no active local lock for the new run was observed. This does **not** prove remote worker liveness.
+- 07:00 CST trigger: fresh Run ID dbb48e9d-538c-832c-a82f-469c8ea6710b scheduled at 2026-11-28T23:00:00Z, started at 2026-11-28T23:01:03.497042Z; three consecutive registry peeks returned the same ID/start.
+- Registry status remains **in_progress**, with no latest_result and no chat_ref. The pre-reconciliation lock snapshot named previous PID 1448287, which is no longer alive; no active local lock for the new run was observed. This does **not** prove remote worker liveness.
 - No run-owned canonical artifact progress has yet been verified. The previous same-ID started_at mutation incident remains open until the new run's artifact timestamps/frontier and public SHA show monotonic progress.
 - Automation remains enabled and expected-active. Next expected slot: **08:00 CST**, not yet verified.
 
