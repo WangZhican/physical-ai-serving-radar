@@ -1,6 +1,6 @@
 {
   "checkpoint_id": "PHYSICAL_AI_SERVING_20261129_0600_CURRENT_RUNcd6d8ed9_S20261128T220449Z",
-  "generated_beijing": "2026-11-29T06:41:40+08:00",
+  "generated_beijing": "2026-11-29T07:04:16+08:00",
   "run_id": "cd6d8ed9-f548-8321-9485-e198643185f3",
   "coverage": {
     "rolling_24h": {
@@ -178,18 +178,168 @@
     "sys_first_abstracts_verified": 8,
     "main_trunk_abstracts_verified": 8,
     "named_fulltext_status": "FULLTEXT_HTML_VERIFIED_3_OF_3",
-    "abstract_review_status": "OFFICIAL_ABSTRACT_VERIFIED_20_OF_20_SEMANTIC_REVIEW_PENDING"
+    "abstract_review_status": "ADJUDICATED_ABSTRACT_ONLY",
+    "abstracts_adjudicated": 20,
+    "semantic_decision_counts": {
+      "CORE_SYS_CANDIDATE": 0,
+      "SYS_ALG_BOUNDARY": 13,
+      "SYSTEMS_ADJACENT": 3,
+      "REJECT": 4
+    },
+    "remaining_high_signal_unclassified": 283,
+    "formal_promotions": 0,
+    "fulltext_required_before_promotion": true,
+    "next_fulltext_targets": [
+      "PrimeSim",
+      "FRED",
+      "EKR",
+      "Graph Anchors",
+      "GOLD-SLAM"
+    ],
+    "coverage_credit": false
   },
   "manifests": {
-    "paper_count": 418,
+    "paper_count": 417,
     "pdf_valid": 868,
     "pdf_pending": 3,
     "pdf_invalid": 0,
-    "pdf_orphan_valid": 0,
-    "pdf_trailing_entries": 0,
-    "mutated": false
+    "pdf_orphan_valid": 525,
+    "pdf_trailing_entries": 487,
+    "mutated": false,
+    "paper_canonical_count": 417,
+    "paper_raw_rows": 418,
+    "paper_manifest_mutated": false,
+    "pdf_manifest_mutated": true
   },
   "formal_promotions": 0,
   "coverage_closed": false,
-  "last_good_720h_preserved": true
+  "last_good_720h_preserved": true,
+  "last_substantive_update_beijing": "2026-11-29T06:52:01+08:00",
+  "status": "PARTIAL_COVERAGE_IN_PROGRESS_AUTOMATION_IDENTITY_INCIDENT",
+  "rolling_24h": {
+    "status": "NOT_COVERED",
+    "coverage_credit": false,
+    "oai_exact_count": 0,
+    "atom_page_status": "INCOMPLETE",
+    "official_api_fallback_exact_count": 0,
+    "first_party_html_metadata_closed": false
+  },
+  "rolling_168h": {
+    "status": "PASS_SOURCE_CENSUS_ONLY",
+    "coverage_credit": false,
+    "oai_unique_ids": 1825,
+    "atom_unique_ids": 1825,
+    "sets_equal": true
+  },
+  "sys_first": {
+    "unique_ids_168h": 1825,
+    "high_signal": 306,
+    "unclassified": 283,
+    "abstracts_adjudicated": 20,
+    "semantic_decision_counts": {
+      "CORE_SYS_CANDIDATE": 0,
+      "SYS_ALG_BOUNDARY": 13,
+      "SYSTEMS_ADJACENT": 3,
+      "REJECT": 4
+    }
+  },
+  "cs_lg": {
+    "unique_ids_168h": 1234,
+    "crosslisted": 977,
+    "direct_category_matches": 106
+  },
+  "main_trunk": {
+    "query_total": 46,
+    "query_passed": 46,
+    "query_failed": 0,
+    "unique_results": 268,
+    "not_in_direct_census": 137,
+    "status": "SEARCHED_NOT_COVERED",
+    "coverage_credit": false
+  },
+  "candidate_adjudication": {
+    "status": "ADJUDICATED_ABSTRACT_ONLY",
+    "source_method": "official arXiv abstract fetch",
+    "abstracts_requested": 20,
+    "http_200": 20,
+    "decision_counts": {
+      "CORE_SYS_CANDIDATE": 0,
+      "SYS_ALG_BOUNDARY": 13,
+      "SYSTEMS_ADJACENT": 3,
+      "REJECT": 4
+    },
+    "remaining_high_signal_unclassified": 283,
+    "formal_promotions": 0,
+    "fulltext_required_before_promotion": true,
+    "next_fulltext_targets": [
+      "PrimeSim",
+      "FRED",
+      "EKR",
+      "Graph Anchors",
+      "GOLD-SLAM"
+    ],
+    "decision_artifact": "daily/2026-11-29/SEMANTIC_DECISION_BATCH_0649_CURRENT_RUNcd6d8ed9_S20261128T220449Z.json"
+  },
+  "pdf_retry": {
+    "attempted_at_beijing": "2026-11-29T06:48:45+08:00",
+    "status": "NO_NEW_LEGAL_PDF_RESOLVED",
+    "attempts": 3,
+    "new_legal_pdf_resolved": 0,
+    "pending": 3,
+    "valid": 868,
+    "invalid": 0,
+    "orphan_valid": 525,
+    "trailing_list_entries": 487,
+    "paper_manifest_mutated": false,
+    "pdf_manifest_mutated": true,
+    "retry_again": "after seven-day cooldown or a new legal first-party route",
+    "audit_artifact": "daily/2026-11-29/PDF_RETRY_AUDIT_0645_CURRENT_RUNcd6d8ed9_S20261128T220449Z.json",
+    "failures": [
+      {
+        "candidate": "Eevee",
+        "doi": "10.1145/3767295.3769389",
+        "result": "ACM PDF/ePDF/landing HTTP 403; HKUST portal metadata only"
+      },
+      {
+        "candidate": "ROSGM",
+        "doi": "10.1109/RTAS58335.2023.00015",
+        "result": "IEEE endpoints HTTP 202 HTML; CityUHK metadata only; arXiv false-positive rejected on title/author mismatch"
+      },
+      {
+        "candidate": "TILDE",
+        "doi": "10.1109/DS-RT58998.2023.00010",
+        "result": "IEEE endpoints HTTP 202 HTML; proceedings TOC/researcher/author/lab pages metadata only; no DOI-matching PDF"
+      }
+    ]
+  },
+  "run_identity_provenance": {
+    "status": "SAME_ID_STARTED_AT_MUTATION",
+    "run_id": "cd6d8ed9-f548-8321-9485-e198643185f3",
+    "first_observed_started_at_utc": "2026-11-28T22:04:49.529390Z",
+    "latest_registry_started_at_utc": "2026-11-28T22:32:43.942835Z",
+    "mutation_count": 1,
+    "source_artifacts_diagnostic_only_for_latest_registry_start": true,
+    "automation_enabled": true,
+    "expected_active": true,
+    "next_future_slot_beijing": "2026-11-29T07:00:00+08:00",
+    "next_future_trigger_verified": false
+  },
+  "recall_regression": {
+    "robion_arxiv_2609_12075": "PASS",
+    "route8": "PASS"
+  },
+  "source_anomaly": {
+    "status": "NOT_COVERED",
+    "oai_24h_zero_exact_window_streak": 5,
+    "oai_24h_exact_results": 0,
+    "atom_24h_status": "INCOMPLETE",
+    "official_api_date_filter_attempted": true,
+    "official_api_fallback_exact_results": 0,
+    "first_party_html_metadata_attempted": true,
+    "first_party_fallback_closed_24h": false,
+    "last_good_720h_preserved": true
+  },
+  "public_sync": {
+    "status": "INCLUDED_IN_PUBLISH_COMMIT"
+  }
 }
