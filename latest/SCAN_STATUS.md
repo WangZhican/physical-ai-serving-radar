@@ -18,6 +18,13 @@
 - PDF manifest: 868 valid, 3 pending, 0 invalid, 525 orphan-valid, 487 trailing-list entries. Paper manifest remains 417 canonical / 418 raw and unchanged.
 - Robion arXiv:2609.12075 regression seed: PASS. Route8 regression: PASS.
 
+## Manifest reconciliation
+
+- PDF_DOWNLOAD_MANIFEST: downloads_count=878, valid_pdf_count=868, pdf_manifest_valid_count=878, pending=3, invalid=0, orphan_valid_pdf_files=525. Orphan inventory and manifest summary reconciliation remain open.
+- PAPER_MANIFEST: 417 canonical records / 418 raw rows; valid_pdf_count=864 versus pdf_manifest_valid_count=862, with manifest_valid_pdf_count_mismatch=true. No new paper rows and no Paper Manifest mutation this checkpoint.
+- Pending frontier: 11 candidate manifest IDs, 11 PDF paths, 3 same-version duplicate-copy paths, 21 candidate evidence artifacts, 3 verified unmanifested candidate PDFs; candidate frontier trailing-list entries=487.
+- The manifest audit did not mutate either manifest. Formal promotions remain 0; coverage is not closed.
+
 ## Scheduler recovery observation
 - 07:00 CST trigger: fresh Run ID dbb48e9d-538c-832c-a82f-469c8ea6710b scheduled at 2026-11-28T23:00:00Z, started at 2026-11-28T23:01:03.497042Z; the same ID/start was returned by two consecutive registry peeks.
 - Two consecutive registry peeks returned the same new Run ID and started_at. The registry still reports **in_progress**, with no latest_result and no chat_ref. The pre-reconciliation lock snapshot named previous PID 1448287, which is no longer alive; no active local lock for the new run was observed. This does **not** prove remote worker liveness.

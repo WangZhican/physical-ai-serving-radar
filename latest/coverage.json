@@ -1,6 +1,6 @@
 {
   "checkpoint_id": "PHYSICAL_AI_SERVING_20261129_0600_CURRENT_RUNcd6d8ed9_S20261128T220449Z",
-  "generated_beijing": "2026-11-29T07:14:54+08:00",
+  "generated_beijing": "2026-11-29T07:18:47+08:00",
   "run_id": "cd6d8ed9-f548-8321-9485-e198643185f3",
   "coverage": {
     "rolling_24h": {
@@ -216,12 +216,25 @@
     "paper_canonical_count": 417,
     "paper_raw_rows": 418,
     "paper_manifest_mutated": false,
-    "pdf_manifest_mutated": true
+    "pdf_manifest_mutated": true,
+    "downloads_count": 878,
+    "pdf_manifest_valid_count": 878,
+    "paper_valid_pdf_count": 864,
+    "paper_pdf_manifest_valid_count": 862,
+    "paper_manifest_valid_pdf_count_mismatch": true,
+    "manifest_reconciliation_pending": true,
+    "manifest_summary_reconciliation_pending": true,
+    "orphan_pdf_inventory_status": "OPEN_RECONCILIATION_FRONTIER",
+    "verified_unmanifested_candidate_pdf_count": 3,
+    "pending_candidate_manifest_ids": 11,
+    "pending_candidate_pdf_paths": 11,
+    "pending_same_version_duplicate_copy_paths": 3,
+    "pending_candidate_evidence_artifacts": 21
   },
   "formal_promotions": 0,
   "coverage_closed": false,
   "last_good_720h_preserved": true,
-  "last_substantive_update_beijing": "2026-11-29T06:52:01+08:00",
+  "last_substantive_update_beijing": "2026-11-29T07:18:47+08:00",
   "status": "PARTIAL_COVERAGE_IN_PROGRESS_AUTOMATION_IDENTITY_INCIDENT",
   "rolling_24h": {
     "status": "NOT_COVERED",
@@ -371,5 +384,41 @@
   "public_sync": {
     "status": "INCLUDED_IN_PUBLISH_COMMIT"
   },
-  "latest_operational_observation_beijing": "2026-11-29T07:14:54+08:00"
+  "latest_operational_observation_beijing": "2026-11-29T07:18:47+08:00",
+  "manifest_reconciliation": {
+    "status": "OPEN_RECONCILIATION_FRONTIER",
+    "audit_mutated_manifests": false,
+    "pdf_download_manifest": {
+      "downloads_count": 878,
+      "valid_pdf_count": 868,
+      "pdf_manifest_valid_count": 878,
+      "pending_pdf_count": 3,
+      "invalid_pdf_count": 0,
+      "orphan_valid_pdf_files": 525,
+      "orphan_pdf_inventory_status": "OPEN_RECONCILIATION_FRONTIER",
+      "manifest_reconciliation_pending": true,
+      "manifest_summary_reconciliation_pending": true,
+      "verified_unmanifested_candidate_pdf_count": 3,
+      "pending_candidate_manifest_ids": 11,
+      "pending_candidate_pdf_paths": 11,
+      "pending_same_version_duplicate_copy_paths": 3,
+      "pending_candidate_evidence_artifacts": 21
+    },
+    "paper_manifest": {
+      "canonical_paper_count": 417,
+      "raw_rows": 418,
+      "valid_pdf_count": 864,
+      "pdf_manifest_valid_count": 862,
+      "manifest_valid_pdf_count_mismatch": true,
+      "paper_manifest_mutated_this_checkpoint": false,
+      "new_paper_rows_this_checkpoint": 0
+    },
+    "candidate_frontier": {
+      "unclassified_high_signal": 283,
+      "abstracts_adjudicated": 20,
+      "formal_promotions": 0,
+      "frontier_trailing_list_entries": 487
+    },
+    "next_action": "Reconcile manifest counters and orphan inventory while continuing full-text work independently."
+  }
 }
