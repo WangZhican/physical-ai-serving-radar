@@ -1,6 +1,6 @@
 {
   "checkpoint_id": "PHYSICAL_AI_SERVING_20261129_0600_CURRENT_RUNcd6d8ed9_S20261128T220449Z",
-  "generated_beijing": "2026-11-29T07:18:47+08:00",
+  "generated_beijing": "2026-11-29T07:34:20+08:00",
   "run_id": "cd6d8ed9-f548-8321-9485-e198643185f3",
   "coverage": {
     "rolling_24h": {
@@ -184,7 +184,7 @@
   "candidate_evidence": {
     "sys_first_abstracts_verified": 8,
     "main_trunk_abstracts_verified": 8,
-    "named_fulltext_status": "FULLTEXT_HTML_VERIFIED_3_OF_3",
+    "named_fulltext_status": "FULLTEXT_VERIFIED_3_OF_3_RECHECKED_FIRST_PARTY_NO_PROMOTION",
     "abstract_review_status": "ADJUDICATED_ABSTRACT_ONLY",
     "abstracts_adjudicated": 20,
     "semantic_decision_counts": {
@@ -196,14 +196,121 @@
     "remaining_high_signal_unclassified": 283,
     "formal_promotions": 0,
     "fulltext_required_before_promotion": true,
-    "next_fulltext_targets": [
-      "PrimeSim",
-      "FRED",
-      "EKR",
-      "Graph Anchors",
-      "GOLD-SLAM"
+    "next_fulltext_targets": [],
+    "coverage_credit": false,
+    "next_evidence_targets": [
+      "KerColle arXiv:2609.22335",
+      "StreamingWAM arXiv:2610.15585",
+      "HarnessPAI arXiv:2609.29166"
     ],
-    "coverage_credit": false
+    "latest_first_party_rechecks": [
+      {
+        "name": "KerColle",
+        "arxiv_id": "2609.22335",
+        "title": "KerColle",
+        "status": "FULLTEXT_VERIFIED_UNPROMOTED",
+        "last_good_official_html_status": 200,
+        "last_good_official_html_url": "https://arxiv.org/html/2609.22335",
+        "last_good_repository_link_count": 0,
+        "github_search": {
+          "query_KerColle_results": 0,
+          "query_2609.22335_results": 0
+        },
+        "current_official_html_refresh_status": "FAILED_DISABLEDERROR_LAST_GOOD_PRESERVED",
+        "author_linked_repository": "NOT_FOUND",
+        "promotion_decision": "NO_PROMOTION",
+        "evidence_gate": "Find an author-linked implementation and license, or retain no-code status; require reproducible GPU-concurrency and physical-GPU/real-robot p95/p99 plus fleet-SLO evidence before promotion."
+      },
+      {
+        "name": "StreamingWAM",
+        "arxiv_id": "2610.15585",
+        "title": "StreamingWAM: Streaming World Action Modeling via Chunk-Wise Staircase Flow Matching",
+        "status": "FULLTEXT_VERIFIED_UNPROMOTED",
+        "official_project_page": "https://renshaojie233.github.io/StreamingWAM/",
+        "official_project_page_arxiv_id": "2610.15585",
+        "repository": "renshaojie233/StreamingWAM",
+        "repository_url": "https://github.com/renshaojie233/StreamingWAM",
+        "repository_visibility": "public",
+        "default_branch": "main",
+        "archived": false,
+        "license": "MIT",
+        "license_sha": "1b4be35d9403359f26a33d7017f3f91b49deec25",
+        "readme_sha": "707e4322f7588774ad99eb4c88be4b2c287b988d",
+        "latest_commit": {
+          "sha": "6cc70f74b2358bad06ef15b91a62737372d50d74",
+          "created_at": "2026-11-15T09:16:14Z",
+          "message": "Add asynchronous reversal baseline demos and collapsible camera views"
+        },
+        "latest_commit_ci": {
+          "combined_statuses": 0,
+          "workflow_runs": 0
+        },
+        "readme_reported_results": {
+          "libero_plus_clean_success": "82.12% (8,237/10,030)",
+          "libero_plus_legacy_success": "79.36% (7,960/10,030)",
+          "real_robot_rolling_inference": "15 Hz",
+          "real_world_dataset": "590 trajectories across seven tasks"
+        },
+        "release_reproducibility_entrypoints": [
+          "python scripts/check_release.py",
+          "python -m compileall -q src experiments scripts",
+          "scripts/smoke_test_libero.sh",
+          "experiments/libero/eval_libero_task_list_multi_k.py"
+        ],
+        "independent_execution_performed": false,
+        "p95_p99_fleet_slo_evidence": "NOT_FOUND_IN_INSPECTED_SOURCES",
+        "project_page_evidence": {
+          "paper_and_code_links": true,
+          "lowest_steady_state_replanning_latency_claim": true,
+          "same_backbone_comparison": true,
+          "real_robot_results_section": true
+        },
+        "misattributed_pr4_correction": {
+          "repository": "SJTU-DENG-Lab/Streaming-WAM",
+          "readme_arxiv_id": "2609.28927",
+          "candidate_arxiv_id": "2610.15585",
+          "same_paper": false,
+          "pr_number": 4,
+          "pr_state": "open",
+          "merged": false,
+          "reviews": 0,
+          "comments": 0,
+          "review_threads": 0,
+          "commit_statuses": 0,
+          "workflow_runs": 0,
+          "pr_body_claims_111_tests_passed": true,
+          "independent_ci_verified": false,
+          "do_not_attribute_to_candidate": true
+        },
+        "promotion_decision": "NO_PROMOTION",
+        "evidence_gate": "Run the repository release checks and independent LIBERO/real-robot reproduction; obtain p95/p99 and multi-robot/fleet-serving SLO evidence. The unrelated SJTU-DENG-Lab PR #4 is not evidence for this arXiv ID."
+      },
+      {
+        "name": "HarnessPAI",
+        "arxiv_id": "2609.29166",
+        "title": "HarnessPAI: An Evolving Harness for Physical AI",
+        "status": "FULLTEXT_VERIFIED_UNPROMOTED",
+        "repository": "Darwin-Agent/HarnessPAI",
+        "repository_url": "https://github.com/Darwin-Agent/HarnessPAI",
+        "repository_visibility": "public",
+        "default_branch": "main",
+        "archived": false,
+        "pyproject_license_declaration": "MIT",
+        "pyproject_sha": "de6b05c502cdca6ea805396a5a469fe249386888",
+        "root_license_file_status": "404",
+        "readme_sha": "20edd7c901693c4f0a3a975cb389cec85f5925d6",
+        "readme_reported_results": {
+          "libero_pro_gain": "+61.6 percentage points",
+          "robocasa_atomic_seen_gain": "+27.2 percentage points",
+          "experimental_settings": 7
+        },
+        "independent_execution_performed": false,
+        "p95_p99_fleet_slo_evidence": "NOT_FOUND_IN_INSPECTED_SOURCES",
+        "promotion_decision": "NO_PROMOTION",
+        "evidence_gate": "Resolve the missing root LICENSE despite the MIT declaration in pyproject.toml; reproduce the harness on a supported embodiment and collect physical-runtime serving latency/SLO evidence."
+      }
+    ],
+    "candidate_evidence_recheck_status": "RECHECKED_FIRST_PARTY_NO_PROMOTION"
   },
   "manifests": {
     "paper_count": 417,
@@ -234,7 +341,7 @@
   "formal_promotions": 0,
   "coverage_closed": false,
   "last_good_720h_preserved": true,
-  "last_substantive_update_beijing": "2026-11-29T07:18:47+08:00",
+  "last_substantive_update_beijing": "2026-11-29T07:34:20+08:00",
   "status": "PARTIAL_COVERAGE_IN_PROGRESS_AUTOMATION_IDENTITY_INCIDENT",
   "rolling_24h": {
     "status": "NOT_COVERED",
@@ -359,9 +466,11 @@
       "latest_result": null,
       "chat_ref": null,
       "stable_across_two_peeks": true,
-      "peek_observation_count": 2,
+      "peek_observation_count": 3,
       "local_lock_owner_alive": false,
-      "artifact_progress_verified": false
+      "artifact_progress_verified": false,
+      "stable_across_three_peeks": true,
+      "last_observed_at_beijing": "2026-11-29T07:34:20+08:00"
     },
     "previous_slot_0700_verified": true,
     "previous_slot_0700_run_id": "dbb48e9d-538c-832c-a82f-469c8ea6710b"
@@ -384,7 +493,7 @@
   "public_sync": {
     "status": "INCLUDED_IN_PUBLISH_COMMIT"
   },
-  "latest_operational_observation_beijing": "2026-11-29T07:18:47+08:00",
+  "latest_operational_observation_beijing": "2026-11-29T07:34:20+08:00",
   "manifest_reconciliation": {
     "status": "OPEN_RECONCILIATION_FRONTIER",
     "audit_mutated_manifests": false,
