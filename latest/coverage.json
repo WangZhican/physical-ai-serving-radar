@@ -1,6 +1,6 @@
 {
   "checkpoint_id": "PHYSICAL_AI_SERVING_20261129_0600_CURRENT_RUNcd6d8ed9_S20261128T220449Z",
-  "generated_beijing": "2026-11-29T06:37:05+08:00",
+  "generated_beijing": "2026-11-29T06:41:40+08:00",
   "run_id": "cd6d8ed9-f548-8321-9485-e198643185f3",
   "coverage": {
     "rolling_24h": {
@@ -10,6 +10,7 @@
       "atom_unique": 0,
       "pair_equal": false,
       "coverage_credit": false,
+      "source_census_pass": false,
       "window_utc": [
         "2026-11-27T22:04:49.529390+00:00",
         "2026-11-28T22:04:49.529390+00:00"
@@ -17,10 +18,12 @@
     },
     "rolling_168h": {
       "status": "PASS_SOURCE_CENSUS_ONLY",
-      "oai_exact": 4669,
+      "oai_unique": 1825,
+      "oai_returned_records": 4669,
       "atom_unique": 1825,
       "pair_equal": true,
-      "coverage_credit": true,
+      "coverage_credit": false,
+      "source_census_pass": true,
       "window_utc": [
         "2026-11-21T22:04:49.529390+00:00",
         "2026-11-28T22:04:49.529390+00:00"
@@ -174,14 +177,16 @@
   "candidate_evidence": {
     "sys_first_abstracts_verified": 8,
     "main_trunk_abstracts_verified": 8,
-    "named_fulltext_status": "IN_PROGRESS",
-    "abstract_review_status": "IN_PROGRESS"
+    "named_fulltext_status": "FULLTEXT_HTML_VERIFIED_3_OF_3",
+    "abstract_review_status": "OFFICIAL_ABSTRACT_VERIFIED_20_OF_20_SEMANTIC_REVIEW_PENDING"
   },
   "manifests": {
     "paper_count": 418,
     "pdf_valid": 868,
     "pdf_pending": 3,
     "pdf_invalid": 0,
+    "pdf_orphan_valid": 0,
+    "pdf_trailing_entries": 0,
     "mutated": false
   },
   "formal_promotions": 0,
