@@ -2,7 +2,7 @@
 
 - Research checkpoint: **2026-11-29 06:00 CST**
 - Latest substantive research update: **2026-11-29T07:34:20+08:00** (manifest and named-candidate evidence recheck; no promotion)
-- Latest operational observation: **2026-11-29T07:37:44+08:00**
+- Latest operational observation: **2026-11-29T07:40:32+08:00**
 - Overall status: **PARTIAL_COVERAGE_IN_PROGRESS**
 - Formal promotions: **0**; coverage closed: **false**.
 
