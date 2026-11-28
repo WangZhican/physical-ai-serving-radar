@@ -1,6 +1,6 @@
 {
   "checkpoint_id": "PHYSICAL_AI_SERVING_20261129_0600_CURRENT_RUNcd6d8ed9_S20261128T220449Z",
-  "generated_beijing": "2026-11-29T07:06:03+08:00",
+  "generated_beijing": "2026-11-29T07:14:54+08:00",
   "run_id": "cd6d8ed9-f548-8321-9485-e198643185f3",
   "coverage": {
     "rolling_24h": {
@@ -320,7 +320,7 @@
     ]
   },
   "run_identity_provenance": {
-    "status": "SAME_ID_STARTED_AT_MUTATION",
+    "status": "SAME_ID_STARTED_AT_MUTATION_FRESH_TRIGGER_ID_OBSERVED_ARTIFACT_PROGRESS_PENDING",
     "run_id": "cd6d8ed9-f548-8321-9485-e198643185f3",
     "first_observed_started_at_utc": "2026-11-28T22:04:49.529390Z",
     "latest_registry_started_at_utc": "2026-11-28T22:32:43.942835Z",
@@ -328,8 +328,30 @@
     "source_artifacts_diagnostic_only_for_latest_registry_start": true,
     "automation_enabled": true,
     "expected_active": true,
-    "next_future_slot_beijing": "2026-11-29T07:00:00+08:00",
-    "next_future_trigger_verified": false
+    "next_future_slot_beijing": "2026-11-29T08:00:00+08:00",
+    "next_future_trigger_verified": false,
+    "previous_incident": {
+      "run_id": "cd6d8ed9-f548-8321-9485-e198643185f3",
+      "first_observed_started_at_utc": "2026-11-28T22:04:49.529390Z",
+      "latest_registry_started_at_utc": "2026-11-28T22:32:43.942835Z",
+      "mutation_count": 1,
+      "source_artifacts_diagnostic_only_for_latest_registry_start": true
+    },
+    "latest_registry_run_observation": {
+      "run_id": "dbb48e9d-538c-832c-a82f-469c8ea6710b",
+      "scheduled_for_utc": "2026-11-28T23:00:00Z",
+      "started_at_utc": "2026-11-28T23:01:03.497042Z",
+      "recorded_status": "in_progress",
+      "completed_at_utc": null,
+      "latest_result": null,
+      "chat_ref": null,
+      "stable_across_two_peeks": true,
+      "peek_observation_count": 2,
+      "local_lock_owner_alive": false,
+      "artifact_progress_verified": false
+    },
+    "previous_slot_0700_verified": true,
+    "previous_slot_0700_run_id": "dbb48e9d-538c-832c-a82f-469c8ea6710b"
   },
   "recall_regression": {
     "robion_arxiv_2609_12075": "PASS",
@@ -348,5 +370,6 @@
   },
   "public_sync": {
     "status": "INCLUDED_IN_PUBLISH_COMMIT"
-  }
+  },
+  "latest_operational_observation_beijing": "2026-11-29T07:14:54+08:00"
 }
