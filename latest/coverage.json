@@ -1,6 +1,6 @@
 {
   "checkpoint_id": "PHYSICAL_AI_SERVING_20261129_0600_CURRENT_RUNcd6d8ed9_S20261128T220449Z",
-  "generated_beijing": "2026-11-29T07:04:16+08:00",
+  "generated_beijing": "2026-11-29T07:06:03+08:00",
   "run_id": "cd6d8ed9-f548-8321-9485-e198643185f3",
   "coverage": {
     "rolling_24h": {
@@ -169,9 +169,16 @@
     "sys_first": {
       "unique_ids": 1825,
       "high_signal": 306,
-      "unclassified": 303,
+      "unclassified": 283,
       "robion": "PASS",
-      "route8": "PASS"
+      "route8": "PASS",
+      "abstracts_adjudicated": 20,
+      "semantic_decision_counts": {
+        "CORE_SYS_CANDIDATE": 0,
+        "SYS_ALG_BOUNDARY": 13,
+        "SYSTEMS_ADJACENT": 3,
+        "REJECT": 4
+      }
     }
   },
   "candidate_evidence": {
@@ -205,7 +212,7 @@
     "pdf_invalid": 0,
     "pdf_orphan_valid": 525,
     "pdf_trailing_entries": 487,
-    "mutated": false,
+    "mutated": true,
     "paper_canonical_count": 417,
     "paper_raw_rows": 418,
     "paper_manifest_mutated": false,
