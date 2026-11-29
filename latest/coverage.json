@@ -1,266 +1,83 @@
 {
-  "checkpoint_id": "PHYSICAL_AI_SERVING_20261129_1254_CURRENT_RUNfa967e02_S20261129T045445Z",
-  "generated_beijing": "2026-11-29T09:03:09+08:00",
-  "run_id": "f63665b0-2108-8321-a1fa-e44c11d42114",
+  "checkpoint_id": "PHYSICAL_AI_SERVING_20261130_0130_CURRENT_RUN817cd1d1_S20261129T173020Z",
+  "generated_beijing": "2026-11-30T01:54:04+08:00",
+  "run_id": "817cd1d1-2344-832a-9d8d-8de9fe8c4212",
+  "run_instance_started_at_utc": "2026-11-29T17:30:20.682044Z",
+  "run_registry_status": "failed_after_partial_source_checkpoint",
   "coverage": {
     "rolling_24h": {
-      "status": "NOT_COVERED",
+      "status": "NOT_COVERED_ZERO_EXACT_WINDOW",
+      "window_utc": [
+        "2026-11-28T17:30:20.682044+00:00",
+        "2026-11-29T17:30:20.682044+00:00"
+      ],
+      "oai_status": "PASS",
       "oai_exact": 0,
+      "oai_unique": 0,
       "atom_status": "INCOMPLETE",
       "atom_unique": 0,
-      "pair_equal": false,
+      "pair_sets_equal": true,
+      "official_date_filter_fallback": "PENDING",
       "coverage_credit": false,
-      "source_census_pass": false,
-      "window_utc": [
-        "2026-11-27T23:59:56.169909+00:00",
-        "2026-11-28T23:59:56.169909+00:00"
-      ]
+      "source_census_pass": false
     },
     "rolling_168h": {
       "status": "PASS_SOURCE_CENSUS_ONLY",
-      "oai_unique": 1809,
-      "oai_returned_records": 4634,
-      "atom_unique": 1809,
-      "pair_equal": true,
-      "coverage_credit": false,
-      "source_census_pass": true,
       "window_utc": [
-        "2026-11-21T23:59:56.169909+00:00",
-        "2026-11-28T23:59:56.169909+00:00"
-      ]
+        "2026-11-22T17:30:20.682044+00:00",
+        "2026-11-29T17:30:20.682044+00:00"
+      ],
+      "oai_unique": 1636,
+      "atom_unique": 1636,
+      "sets_equal": true,
+      "coverage_credit": false,
+      "source_census_pass": true
+    },
+    "rolling_720h": {
+      "status": "LAST_GOOD_PRESERVED_NOT_REFRESHED",
+      "last_good_preserved": true
     },
     "main_trunk": {
-      "status": "SEARCHED_NOT_COVERED",
+      "status": "PENDING_NOT_EXECUTED",
       "query_total": 46,
-      "query_pass": 46,
+      "query_pass": 0,
       "query_failed": 0,
-      "unique_in_window": 264,
-      "unique_not_in_direct_census": 135,
       "coverage_credit": false
     },
     "cs_lg": {
-      "24h": {
-        "window_utc": [
-          "2026-11-27T23:59:56.169909+00:00",
-          "2026-11-28T23:59:56.169909+00:00"
-        ],
-        "oai_status": "PASS",
-        "cs_lg_unique": 0,
-        "cs_lg_crosslisted_unique": 0,
-        "cs_lg_crosslisted_with_dc_ar_pf_ro": 0,
-        "other_category_pair_counts": {},
-        "status": "NOT_COVERED_ZERO_EXACT_WINDOW",
-        "coverage_credit": false
-      },
-      "168h": {
-        "window_utc": [
-          "2026-11-21T23:59:56.169909+00:00",
-          "2026-11-28T23:59:56.169909+00:00"
-        ],
-        "oai_status": "PASS",
-        "cs_lg_unique": 1224,
-        "cs_lg_crosslisted_unique": 968,
-        "cs_lg_crosslisted_with_dc_ar_pf_ro": 105,
-        "other_category_pair_counts": {
-          "astro-ph.CO": 2,
-          "astro-ph.EP": 2,
-          "astro-ph.GA": 1,
-          "astro-ph.HE": 1,
-          "astro-ph.IM": 4,
-          "cond-mat.dis-nn": 3,
-          "cond-mat.mes-hall": 1,
-          "cond-mat.mtrl-sci": 10,
-          "cond-mat.stat-mech": 2,
-          "cs.AI": 392,
-          "cs.AR": 12,
-          "cs.CC": 6,
-          "cs.CE": 12,
-          "cs.CG": 2,
-          "cs.CL": 178,
-          "cs.CR": 33,
-          "cs.CV": 175,
-          "cs.CY": 11,
-          "cs.DB": 5,
-          "cs.DC": 26,
-          "cs.DM": 1,
-          "cs.DS": 12,
-          "cs.ET": 1,
-          "cs.FL": 2,
-          "cs.GR": 7,
-          "cs.GT": 8,
-          "cs.HC": 6,
-          "cs.IR": 14,
-          "cs.IT": 20,
-          "cs.LO": 3,
-          "cs.MA": 19,
-          "cs.MM": 5,
-          "cs.MS": 1,
-          "cs.NA": 17,
-          "cs.NE": 12,
-          "cs.NI": 4,
-          "cs.PF": 7,
-          "cs.PL": 1,
-          "cs.RO": 65,
-          "cs.SC": 2,
-          "cs.SD": 8,
-          "cs.SE": 12,
-          "cs.SI": 3,
-          "cs.SY": 20,
-          "econ.EM": 4,
-          "econ.GN": 3,
-          "eess.AS": 7,
-          "eess.IV": 14,
-          "eess.SP": 23,
-          "eess.SY": 20,
-          "hep-ex": 3,
-          "hep-lat": 1,
-          "hep-ph": 2,
-          "math-ph": 3,
-          "math.AG": 2,
-          "math.AP": 1,
-          "math.CO": 1,
-          "math.DG": 3,
-          "math.DS": 5,
-          "math.FA": 4,
-          "math.GT": 1,
-          "math.HO": 1,
-          "math.IT": 20,
-          "math.MP": 3,
-          "math.NA": 17,
-          "math.OC": 43,
-          "math.PR": 8,
-          "math.ST": 20,
-          "nlin.CG": 1,
-          "nlin.PS": 1,
-          "nucl-th": 1,
-          "physics.ao-ph": 6,
-          "physics.atom-ph": 1,
-          "physics.bio-ph": 1,
-          "physics.chem-ph": 6,
-          "physics.class-ph": 1,
-          "physics.comp-ph": 11,
-          "physics.data-an": 3,
-          "physics.flu-dyn": 6,
-          "physics.geo-ph": 5,
-          "physics.ins-det": 3,
-          "physics.med-ph": 1,
-          "physics.plasm-ph": 1,
-          "q-bio.BM": 10,
-          "q-bio.CB": 1,
-          "q-bio.GN": 4,
-          "q-bio.MN": 1,
-          "q-bio.NC": 12,
-          "q-bio.QM": 7,
-          "q-fin.CP": 1,
-          "q-fin.EC": 3,
-          "q-fin.PM": 1,
-          "q-fin.PR": 1,
-          "q-fin.RM": 2,
-          "q-fin.TR": 1,
-          "quant-ph": 17,
-          "stat.AP": 9,
-          "stat.CO": 6,
-          "stat.ME": 25,
-          "stat.ML": 134,
-          "stat.TH": 20
-        },
-        "status": "PASS_SOURCE_METADATA_ONLY"
-      }
+      "unique": 1109,
+      "crosslisted_with_mandatory": 92,
+      "coverage_credit": false
     },
     "sys_first": {
-      "unique_ids": 1809,
-      "high_signal": 304,
-      "unclassified": 301,
-      "robion": "PASS",
-      "route8": "PASS"
+      "unique_ids": 1636,
+      "high_signal": 273,
+      "unclassified": 271,
+      "robion_2609_12075_regression": "PASS",
+      "route8_2610_05062_regression": "RETAINED_OUTSIDE_CURRENT_WINDOW"
     }
   },
   "candidate_evidence": {
-    "sys_first_abstracts_verified": 8,
-    "main_trunk_abstracts_verified": 8,
-    "named_fulltext_status": "FULLTEXT_HTML_VERIFIED_3_OF_3",
-    "abstract_review_status": "OFFICIAL_ABSTRACT_VERIFIED_20_OF_20_SEMANTIC_REVIEW_PENDING"
+    "semantic_classification": "OPEN",
+    "main_trunk_reverse_neighborhood": "PENDING",
+    "formal_promotions": 0
   },
   "manifests": {
     "paper_canonical_records": 417,
-    "pdf_downloaded_valid": 868,
-    "pdf_manifest_valid_count": 878,
-    "pdf_manifest_valid_count_reported": 868,
+    "paper_raw_rows": 418,
+    "pdf_downloads": 881,
+    "pdf_valid": 868,
     "pdf_pending": 3,
-    "pdf_invalid": 0,
-    "pdf_orphan_valid_files": 525,
-    "paper_manifest_pdf_valid_count": 862,
-    "paper_manifest_valid_pdf_count_reported": 864,
-    "paper_manifest_orphan_valid_files": 487,
-    "pdf_trailing_list_entries": null,
-    "trailing_list_entries_status": "NOT_RECONCILED",
-    "orphan_pdf_inventory_status": "OPEN_RECONCILIATION_FRONTIER",
-    "manifest_valid_count_mismatch": true,
-    "manifest_reconciliation_pending": true,
-    "mutated_this_checkpoint": false
+    "pdf_invalid": 0
   },
   "formal_promotions": 0,
   "coverage_closed": false,
   "last_good_720h_preserved": true,
-  "manifest_integrity_status": "OPEN_RECONCILIATION_FRONTIER",
-  "manifest_valid_count_mismatch": true,
-  "manifest_reconciliation_pending": true,
-  "last_scan": "PHYSICAL_AI_SERVING_20261129_1254_CURRENT_RUNfa967e02_S20261129T045445Z",
-  "last_updated_beijing": "2026-11-29T13:27:20+08:00",
-  "status": "PARTIAL_SOURCE_CENSUS_AND_FOLLOWUPS_COMPLETE_SEMANTIC_RECALL_OPEN",
-  "rolling_24h": {
-    "status": "NOT_COVERED",
-    "reason": "Expected Saturday US Eastern announcement-calendar gap; exact OAI/Atom counts are zero; no coverage claim.",
-    "window_utc": [
-      "2026-11-28T04:54:45.991460+00:00",
-      "2026-11-29T04:54:45.991460+00:00"
-    ],
-    "oai_exact": 0,
-    "oai_unique": 0,
-    "atom_unique": 0,
-    "official_date_filter_exact": 0
-  },
-  "rolling_168h": {
-    "status": "PASS_SOURCE_CENSUS_ONLY",
-    "window_utc": [
-      "2026-11-22T04:54:45.991460+00:00",
-      "2026-11-29T04:54:45.991460+00:00"
-    ],
-    "oai_unique": 1773,
-    "atom_unique": 1773,
-    "sets_equal": true,
-    "cs_lg_unique": 1200,
-    "cs_lg_crosslisted": 104
-  },
-  "rolling_720h": {
-    "status": "LAST_GOOD_PRESERVED_NOT_REFRESHED",
-    "last_good_checkpoint_id": "PHYSICAL_AI_SERVING_20261106_1721"
-  },
-  "main_trunk": {
-    "status": "SOURCE_ONLY_NOT_COVERED",
-    "query_total": 46,
-    "query_pass": 46,
-    "query_failed": 0,
-    "unique_in_window": 262
-  },
-  "official_new_pages": {
-    "status": "FIRST_PARTY_NEW_HTML_METADATA_CHECKED_NOT_COVERAGE",
-    "categories_http200": 5,
-    "categories_total": 5
-  },
-  "candidate_abstract_review": {
-    "requested": 0,
-    "http200": 0,
-    "formal_promotions": 0
-  },
-  "paper_manifest": {
-    "canonical": 417,
-    "raw_rows": 418
-  },
-  "pdf_manifest": {
-    "downloads": 881,
-    "valid": 868,
-    "pending": 3,
-    "invalid": 0
-  }
+  "status": "PARTIAL_SOURCE_CENSUS_COMPLETE_SEMANTIC_RECALL_OPEN",
+  "notes": [
+    "This is a partial source checkpoint, not full coverage certification.",
+    "OAI exact=0 and Atom INCOMPLETE do not establish 24h coverage.",
+    "The current 168h paired census is source-census evidence only; semantic, reverse-neighborhood, venue/project, and candidate gates remain open.",
+    "The automation run was recorded failed after this partial checkpoint; the automation remains enabled."
+  ]
 }
