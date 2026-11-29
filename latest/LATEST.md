@@ -13,3 +13,4 @@
 - Last-good 30d/720h snapshot preserved; no PDFs are published here.
 
 See [hourly checkpoint](hourly/2026-11-30-0459.md) and [coverage status](coverage.json).
+- Public sync: verified; heartbeat commit 20065c751df92833425490b2d92059be6f7d1210 independently matched HTTPS and SSH ls-remote.

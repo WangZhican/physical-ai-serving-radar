@@ -16,3 +16,4 @@ Research status: PARTIAL_SOURCE_CENSUS_COMPLETE_SEMANTIC_RECALL_OPEN
 - Last-good 30d/720h preserved; no PDFs are published.
 
 This status is intentionally conservative: SEARCHED is not COVERED.
+Public sync: verified; heartbeat commit 20065c751df92833425490b2d92059be6f7d1210 independently matched HTTPS and SSH ls-remote.

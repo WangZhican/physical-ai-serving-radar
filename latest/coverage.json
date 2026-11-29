@@ -1,6 +1,6 @@
 {
   "checkpoint_id": "PHYSICAL_AI_SERVING_20261130_0459_CURRENT_RUNb931825f_S20261129T205906Z",
-  "generated_beijing": "2026-11-30T06:14:11+08:00",
+  "generated_beijing": "2026-11-30T06:17:41+08:00",
   "run_id": "b931825f-4b64-8330-a75c-30c73058bc59",
   "run_instance_started_at_utc": "2026-11-29T20:59:06.216755Z",
   "run_registry_status": "source_checkpoint_published_after_followup_sync",
@@ -78,5 +78,11 @@
     "OAI exact=0 and Atom INCOMPLETE do not establish 24h coverage.",
     "The current 168h paired census is source-census evidence only; semantic, reverse-neighborhood, venue/project, and candidate gates remain open.",
     "The automation run was recorded failed after this partial checkpoint; the automation remains enabled."
-  ]
+  ],
+  "public_sync": {
+    "status": "PUBLIC_SYNC_VERIFIED",
+    "pending": false,
+    "verified_heartbeat_commit_sha": "20065c751df92833425490b2d92059be6f7d1210",
+    "verification_method": "independent HTTPS and SSH ls-remote"
+  }
 }
