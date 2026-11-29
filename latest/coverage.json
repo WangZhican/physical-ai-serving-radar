@@ -1,5 +1,5 @@
 {
-  "checkpoint_id": "PHYSICAL_AI_SERVING_20261129_0800_CURRENT_RUNf63665b0_S20261128T235956Z",
+  "checkpoint_id": "PHYSICAL_AI_SERVING_20261129_1254_CURRENT_RUNfa967e02_S20261129T045445Z",
   "generated_beijing": "2026-11-29T09:03:09+08:00",
   "run_id": "f63665b0-2108-8321-a1fa-e44c11d42114",
   "coverage": {
@@ -204,5 +204,63 @@
   "last_good_720h_preserved": true,
   "manifest_integrity_status": "OPEN_RECONCILIATION_FRONTIER",
   "manifest_valid_count_mismatch": true,
-  "manifest_reconciliation_pending": true
+  "manifest_reconciliation_pending": true,
+  "last_scan": "PHYSICAL_AI_SERVING_20261129_1254_CURRENT_RUNfa967e02_S20261129T045445Z",
+  "last_updated_beijing": "2026-11-29T13:27:20+08:00",
+  "status": "PARTIAL_SOURCE_CENSUS_AND_FOLLOWUPS_COMPLETE_SEMANTIC_RECALL_OPEN",
+  "rolling_24h": {
+    "status": "NOT_COVERED",
+    "reason": "Expected Saturday US Eastern announcement-calendar gap; exact OAI/Atom counts are zero; no coverage claim.",
+    "window_utc": [
+      "2026-11-28T04:54:45.991460+00:00",
+      "2026-11-29T04:54:45.991460+00:00"
+    ],
+    "oai_exact": 0,
+    "oai_unique": 0,
+    "atom_unique": 0,
+    "official_date_filter_exact": 0
+  },
+  "rolling_168h": {
+    "status": "PASS_SOURCE_CENSUS_ONLY",
+    "window_utc": [
+      "2026-11-22T04:54:45.991460+00:00",
+      "2026-11-29T04:54:45.991460+00:00"
+    ],
+    "oai_unique": 1773,
+    "atom_unique": 1773,
+    "sets_equal": true,
+    "cs_lg_unique": 1200,
+    "cs_lg_crosslisted": 104
+  },
+  "rolling_720h": {
+    "status": "LAST_GOOD_PRESERVED_NOT_REFRESHED",
+    "last_good_checkpoint_id": "PHYSICAL_AI_SERVING_20261106_1721"
+  },
+  "main_trunk": {
+    "status": "SOURCE_ONLY_NOT_COVERED",
+    "query_total": 46,
+    "query_pass": 46,
+    "query_failed": 0,
+    "unique_in_window": 262
+  },
+  "official_new_pages": {
+    "status": "FIRST_PARTY_NEW_HTML_METADATA_CHECKED_NOT_COVERAGE",
+    "categories_http200": 5,
+    "categories_total": 5
+  },
+  "candidate_abstract_review": {
+    "requested": 0,
+    "http200": 0,
+    "formal_promotions": 0
+  },
+  "paper_manifest": {
+    "canonical": 417,
+    "raw_rows": 418
+  },
+  "pdf_manifest": {
+    "downloads": 881,
+    "valid": 868,
+    "pending": 3,
+    "invalid": 0
+  }
 }

@@ -1,10 +1,15 @@
-# Scan Status
+# Scan status
 
-Checkpoint: PHYSICAL_AI_SERVING_20261129_0800_CURRENT_RUNf63665b0_S20261128T235956Z
+Checkpoint: PHYSICAL_AI_SERVING_20261129_1254_CURRENT_RUNfa967e02_S20261129T045445Z
+Generated: 2026-11-29T13:27:20+08:00
+Research status: PARTIAL_SOURCE_CENSUS_AND_FOLLOWUPS_COMPLETE_SEMANTIC_RECALL_OPEN
 
-Status: **PARTIAL_COVERAGE_IN_PROGRESS**. Rolling 24h remains **NOT_COVERED**; rolling 168h is **PASS_SOURCE_CENSUS_ONLY**. Main-trunk queries are search evidence only and do not upgrade coverage.
+- 24h: NOT_COVERED — expected Saturday US Eastern arXiv announcement gap; direct and official first-party checks were performed.
+- 7d: PASS_SOURCE_CENSUS_ONLY — OAI/Atom sets match; cs.LG cross-list and 46-query main-trunk replay checked.
+- Main-trunk: 46/46 query passes; not exhaustive coverage.
+- Official /new pages: 5/5 HTTP 200; not coverage.
+- Promotions: 0.
+- Candidate gates: KerColle / Streaming-WAM / HarnessPAI remain unpromoted.
+- PDFs: 3 pending; no PDFs are published.
 
-24h anomaly handling: OAI exact=0; Atom status=INCOMPLETE; official API date-filter and /new HTML/metadata routes were attempted and returned no exact-window records; 24h remains NOT_COVERED.
-
-Formal promotions: **0**. Current run is in_progress; source and follow-up stages are durable; next future slot is 09:00 CST (next Run ID not yet observed); task remains enabled.
-Manifest integrity: OPEN_RECONCILIATION_FRONTIER (PDF orphan-valid 525 vs Paper Manifest 487; validity counts disagree; trailing-list count not reconciled). Next frontier: semantic classification of high-signal and main-trunk candidates, manifest reconciliation, and the next exact 24h census.
+This status is intentionally conservative: SEARCHED is not COVERED.
