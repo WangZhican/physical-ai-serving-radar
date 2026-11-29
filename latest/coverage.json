@@ -1,6 +1,6 @@
 {
   "checkpoint_id": "PHYSICAL_AI_SERVING_20261129_0800_CURRENT_RUNf63665b0_S20261128T235956Z",
-  "generated_beijing": "2026-11-29T08:58:37+08:00",
+  "generated_beijing": "2026-11-29T09:03:09+08:00",
   "run_id": "f63665b0-2108-8321-a1fa-e44c11d42114",
   "coverage": {
     "rolling_24h": {
@@ -49,7 +49,8 @@
         "cs_lg_crosslisted_unique": 0,
         "cs_lg_crosslisted_with_dc_ar_pf_ro": 0,
         "other_category_pair_counts": {},
-        "status": "PASS_SOURCE_METADATA_ONLY"
+        "status": "NOT_COVERED_ZERO_EXACT_WINDOW",
+        "coverage_credit": false
       },
       "168h": {
         "window_utc": [
@@ -181,15 +182,27 @@
     "abstract_review_status": "OFFICIAL_ABSTRACT_VERIFIED_20_OF_20_SEMANTIC_REVIEW_PENDING"
   },
   "manifests": {
-    "paper_count": 417,
-    "pdf_valid": 868,
+    "paper_canonical_records": 417,
+    "pdf_downloaded_valid": 868,
+    "pdf_manifest_valid_count": 878,
+    "pdf_manifest_valid_count_reported": 868,
     "pdf_pending": 3,
     "pdf_invalid": 0,
-    "pdf_orphan_valid": 0,
-    "pdf_trailing_entries": 0,
-    "mutated": false
+    "pdf_orphan_valid_files": 525,
+    "paper_manifest_pdf_valid_count": 862,
+    "paper_manifest_valid_pdf_count_reported": 864,
+    "paper_manifest_orphan_valid_files": 487,
+    "pdf_trailing_list_entries": null,
+    "trailing_list_entries_status": "NOT_RECONCILED",
+    "orphan_pdf_inventory_status": "OPEN_RECONCILIATION_FRONTIER",
+    "manifest_valid_count_mismatch": true,
+    "manifest_reconciliation_pending": true,
+    "mutated_this_checkpoint": false
   },
   "formal_promotions": 0,
   "coverage_closed": false,
-  "last_good_720h_preserved": true
+  "last_good_720h_preserved": true,
+  "manifest_integrity_status": "OPEN_RECONCILIATION_FRONTIER",
+  "manifest_valid_count_mismatch": true,
+  "manifest_reconciliation_pending": true
 }
