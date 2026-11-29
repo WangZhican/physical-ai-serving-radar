@@ -1,7 +1,7 @@
 {
-  "checkpoint_id": "PHYSICAL_AI_SERVING_20261129_0728_CURRENT_RUNdbb48e9d_S20261128T232826Z",
-  "generated_beijing": "2026-11-29T08:30:15+08:00",
-  "run_id": "dbb48e9d-538c-832c-a82f-469c8ea6710b",
+  "checkpoint_id": "PHYSICAL_AI_SERVING_20261129_0800_CURRENT_RUNf63665b0_S20261128T235956Z",
+  "generated_beijing": "2026-11-29T08:58:37+08:00",
+  "run_id": "f63665b0-2108-8321-a1fa-e44c11d42114",
   "coverage": {
     "rolling_24h": {
       "status": "NOT_COVERED",
@@ -12,21 +12,21 @@
       "coverage_credit": false,
       "source_census_pass": false,
       "window_utc": [
-        "2026-11-27T23:28:26.871908+00:00",
-        "2026-11-28T23:28:26.871908+00:00"
+        "2026-11-27T23:59:56.169909+00:00",
+        "2026-11-28T23:59:56.169909+00:00"
       ]
     },
     "rolling_168h": {
       "status": "PASS_SOURCE_CENSUS_ONLY",
-      "oai_unique": 1814,
-      "oai_returned_records": 4647,
-      "atom_unique": 1814,
+      "oai_unique": 1809,
+      "oai_returned_records": 4634,
+      "atom_unique": 1809,
       "pair_equal": true,
       "coverage_credit": false,
       "source_census_pass": true,
       "window_utc": [
-        "2026-11-21T23:28:26.871908+00:00",
-        "2026-11-28T23:28:26.871908+00:00"
+        "2026-11-21T23:59:56.169909+00:00",
+        "2026-11-28T23:59:56.169909+00:00"
       ]
     },
     "main_trunk": {
@@ -34,33 +34,32 @@
       "query_total": 46,
       "query_pass": 46,
       "query_failed": 0,
-      "unique_in_window": 267,
-      "unique_not_in_direct_census": 136,
+      "unique_in_window": 264,
+      "unique_not_in_direct_census": 135,
       "coverage_credit": false
     },
     "cs_lg": {
       "24h": {
         "window_utc": [
-          "2026-11-27T23:28:26.871908+00:00",
-          "2026-11-28T23:28:26.871908+00:00"
+          "2026-11-27T23:59:56.169909+00:00",
+          "2026-11-28T23:59:56.169909+00:00"
         ],
-        "oai_status": "SEARCHED_ZERO_EXACT_WINDOW_NOT_COVERED",
+        "oai_status": "PASS",
         "cs_lg_unique": 0,
         "cs_lg_crosslisted_unique": 0,
         "cs_lg_crosslisted_with_dc_ar_pf_ro": 0,
         "other_category_pair_counts": {},
-        "status": "SEARCHED_ZERO_EXACT_WINDOW_NOT_COVERED",
-        "coverage_credit": false
+        "status": "PASS_SOURCE_METADATA_ONLY"
       },
       "168h": {
         "window_utc": [
-          "2026-11-21T23:28:26.871908+00:00",
-          "2026-11-28T23:28:26.871908+00:00"
+          "2026-11-21T23:59:56.169909+00:00",
+          "2026-11-28T23:59:56.169909+00:00"
         ],
-        "oai_status": "PASS_SOURCE_METADATA_ONLY",
-        "cs_lg_unique": 1227,
-        "cs_lg_crosslisted_unique": 971,
-        "cs_lg_crosslisted_with_dc_ar_pf_ro": 106,
+        "oai_status": "PASS",
+        "cs_lg_unique": 1224,
+        "cs_lg_crosslisted_unique": 968,
+        "cs_lg_crosslisted_with_dc_ar_pf_ro": 105,
         "other_category_pair_counts": {
           "astro-ph.CO": 2,
           "astro-ph.EP": 2,
@@ -89,7 +88,7 @@
           "cs.GR": 7,
           "cs.GT": 8,
           "cs.HC": 6,
-          "cs.IR": 15,
+          "cs.IR": 14,
           "cs.IT": 20,
           "cs.LO": 3,
           "cs.MA": 19,
@@ -100,18 +99,18 @@
           "cs.NI": 4,
           "cs.PF": 7,
           "cs.PL": 1,
-          "cs.RO": 66,
+          "cs.RO": 65,
           "cs.SC": 2,
           "cs.SD": 8,
           "cs.SE": 12,
           "cs.SI": 3,
-          "cs.SY": 21,
+          "cs.SY": 20,
           "econ.EM": 4,
           "econ.GN": 3,
           "eess.AS": 7,
           "eess.IV": 14,
           "eess.SP": 23,
-          "eess.SY": 21,
+          "eess.SY": 20,
           "hep-ex": 3,
           "hep-lat": 1,
           "hep-ph": 2,
@@ -127,7 +126,7 @@
           "math.IT": 20,
           "math.MP": 3,
           "math.NA": 17,
-          "math.OC": 44,
+          "math.OC": 43,
           "math.PR": 8,
           "math.ST": 20,
           "nlin.CG": 1,
@@ -164,164 +163,33 @@
           "stat.ML": 134,
           "stat.TH": 20
         },
-        "status": "PASS_SOURCE_METADATA_ONLY",
-        "coverage_credit": false
+        "status": "PASS_SOURCE_METADATA_ONLY"
       }
     },
     "sys_first": {
-      "unique_ids": 1814,
-      "high_signal": 305,
-      "unclassified": 302,
+      "unique_ids": 1809,
+      "high_signal": 304,
+      "unclassified": 301,
       "robion": "PASS",
       "route8": "PASS"
     }
   },
   "candidate_evidence": {
-    "named_fulltext_html_verified_count": 3,
-    "candidates": [
-      {
-        "name": "KerColle",
-        "id": "arxiv:2609.22335",
-        "status": "HTML_VERIFIED_NO_AUTHOR_LINKED_REPOSITORY"
-      },
-      {
-        "name": "HarnessPAI",
-        "id": "arxiv:2609.29166",
-        "status": "HTML_VERIFIED_REPOSITORY_LICENSE_PARTIAL",
-        "note": "pyproject indicates MIT; standalone LICENSE URL returned 404"
-      },
-      {
-        "name": "Streaming-WAM",
-        "fulltext_checked_id": "arxiv:2610.15585",
-        "manifest_id": "arxiv:2609.28927",
-        "status": "IDENTITY_MISMATCH_UNRESOLVED"
-      }
-    ],
-    "promotion_gate": "PDF, manifest linkage, classification, and public checkpoint must all close before promotion",
-    "formal_promotions": 0
+    "sys_first_abstracts_verified": 8,
+    "main_trunk_abstracts_verified": 8,
+    "named_fulltext_status": "FULLTEXT_HTML_VERIFIED_3_OF_3",
+    "abstract_review_status": "OFFICIAL_ABSTRACT_VERIFIED_20_OF_20_SEMANTIC_REVIEW_PENDING"
   },
   "manifests": {
     "paper_count": 417,
-    "paper_raw_rows": 418,
-    "paper_orphan_valid_last_observed": 487,
-    "paper_orphan_observation_checkpoint_id": "PHYSICAL_AI_SERVING_20261117_0800",
-    "pdf_download_entries": 881,
     "pdf_valid": 868,
     "pdf_pending": 3,
     "pdf_invalid": 0,
-    "pdf_orphan_valid_last_observed": 525,
-    "pdf_orphan_observation_checkpoint_id": "PHYSICAL_AI_SERVING_20261117_0800",
-    "latest_detailed_reconciliation_orphan_last_observed": 493,
-    "latest_detailed_reconciliation_checkpoint_id": "PHYSICAL_AI_SERVING_20261117_1600",
-    "manifest_reconciliation_pending": true,
-    "orphan_inventory_status": "OPEN_RECONCILIATION_FRONTIER",
-    "pdf_trailing_entries": null,
-    "legacy_trailing_alias": 487,
-    "legacy_trailing_alias_status": "NOT_INDEPENDENTLY_VALIDATED",
-    "pending_candidate_manifest_ids": 11,
-    "pending_candidate_pdf_paths": 11,
-    "pending_same_version_duplicate_copy_paths": 3,
-    "verified_unmanifested_candidate_pdf_count": 3,
+    "pdf_orphan_valid": 0,
+    "pdf_trailing_entries": 0,
     "mutated": false
   },
   "formal_promotions": 0,
   "coverage_closed": false,
-  "last_good_720h_preserved": true,
-  "manifest_reconciliation": {
-    "status": "OPEN_RECONCILIATION_REQUIRED",
-    "stored_orphan_counts_disagree": {
-      "paper_manifest": 487,
-      "pdf_download_manifest": 525,
-      "latest_detailed_audit_last_observed": 493
-    },
-    "fresh_inventory_run": false,
-    "note": "Stored counts are stale and inconsistent; they are not a fresh 2026-11-29 inventory. The legacy trailing alias 487 is not an independent trailing-entry measurement.",
-    "last_detailed_audit_checkpoint_id": "PHYSICAL_AI_SERVING_20261117_1600",
-    "next_action": "Reconcile exact paper IDs, versions, file paths, and SHA-256 before candidate promotion."
-  },
-  "followup": {
-    "status": "COMPLETE_WITH_REDUNDANT_STEP_SKIPPED",
-    "main_trunk": {
-      "primary_queries": "34/34",
-      "expansion_queries": "12/12",
-      "combined_queries": "46/46",
-      "unique_in_window": 267,
-      "unique_not_in_direct_census": 136,
-      "coverage_credit": false
-    },
-    "oai_official_date_filter_fallback": {
-      "24h_exact_total": 0,
-      "status": "SEARCHED_ZERO_EXACT_WINDOW_NOT_COVERED"
-    },
-    "candidate_abstract_review": {
-      "count": 20,
-      "http_200": 20,
-      "provisional_classes": {
-        "core": 13,
-        "boundary": 5,
-        "adjacent": 2
-      }
-    },
-    "named_fulltext_html_verified": [
-      {
-        "name": "KerColle",
-        "id": "arxiv:2609.22335",
-        "text_chars": 114170,
-        "status": "HTML_VERIFIED"
-      },
-      {
-        "name": "HarnessPAI",
-        "id": "arxiv:2609.29166",
-        "text_chars": 143819,
-        "status": "HTML_VERIFIED"
-      },
-      {
-        "name": "Streaming-WAM",
-        "id": "arxiv:2610.15585",
-        "text_chars": 74569,
-        "status": "HTML_VERIFIED",
-        "manifest_id_mismatch": "arxiv:2609.28927"
-      }
-    ],
-    "first_party_repo_metadata_checks": 17,
-    "first_party_license_route_404": [
-      "HarnessPAI standalone LICENSE"
-    ],
-    "formal_promotions": 0,
-    "coverage_closed": false
-  },
-  "run_identity_provenance": {
-    "previous_failed_run": {
-      "run_id": "dbb48e9d-538c-832c-a82f-469c8ea6710b",
-      "started_at_utc": "2026-11-28T23:28:26.871908Z",
-      "completed_at_utc": "2026-11-28T23:53:29.643841Z",
-      "status": "failed",
-      "latest_result": "There was a problem with your scheduled task.",
-      "same_id_started_at_mutation_detected": true,
-      "same_id_started_at_mutation_count": 1,
-      "same_id_started_at_mutation_chain_utc": [
-        "2026-11-28T23:01:03.497042Z",
-        "2026-11-28T23:28:26.871908Z"
-      ],
-      "source_stage_status": "PARTIAL_SOURCE_CENSUS_COMPLETE_SEMANTIC_RECALL_OPEN",
-      "followup_recovery_status": "COMPLETED_WITH_REDUNDANT_STEP_SKIPPED",
-      "public_sync_status": "PASS"
-    },
-    "current_registry_run": {
-      "run_id": "f63665b0-2108-8321-a1fa-e44c11d42114",
-      "started_at_utc": "2026-11-28T23:59:56.169909Z",
-      "status": "in_progress",
-      "distinct_new_run_id": true,
-      "trigger_verified": true,
-      "stable_across_three_peeks": true,
-      "worker_liveness_proven": false,
-      "artifact_progress_verified": false,
-      "next_future_slot_beijing": "2026-11-29T09:00:00+08:00",
-      "next_future_trigger_verified": false
-    },
-    "automation_enabled": true,
-    "expected_active": true
-  },
-  "public_sync_status": "PUSHED_PENDING_POST_COMMIT_REMOTE_VERIFICATION",
-  "previous_verified_remote_sha_before_correction": "ccfd2b5a13421d9f0445ee6159565186c249aafb"
+  "last_good_720h_preserved": true
 }
