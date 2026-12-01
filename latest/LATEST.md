@@ -1,3 +1,11 @@
+## Current checkpoint — 2026-12-02T03:01:47+08:00
+
+- ID: `PHYSICAL_AI_SERVING_20261202_0229_CURRENT_RUN585a2218_S20261201T182937Z`
+- Status: PARTIAL_CHECKPOINT_SEALED; coverage IN_PROGRESS; 0 promotions
+- 24h / 7d direct census: 50 / 6,588 exact records; 22 / 2,617 unique IDs
+- Main trunk: 33/46 queries; 13 HTTP 429 failures
+- Report: [2026-12-02-0229](hourly/2026-12-02-0229.md)
+
 # Latest Physical AI Serving Radar
 
 - Checkpoint: `PHYSICAL_AI_SERVING_20261202_0026_CURRENT_RUN6a5590c7_S20261201T162621Z`
