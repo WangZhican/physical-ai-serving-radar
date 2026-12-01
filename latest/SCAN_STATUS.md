@@ -1,15 +1,14 @@
-## 2026-12-02T03:52:53+08:00 — PHYSICAL_AI_SERVING_20261202_0329_CURRENT_RUN9cf65dfb_S20261201T192903Z
+## 2026-12-02T06:50:11+08:00 — PHYSICAL_AI_SERVING_20261202_0627_CURRENT_RUNea2df0d9_S20261201T222708Z
 
 - Checkpoint: CHECKPOINT_SEALED
-- Coverage: IN_PROGRESS_NOT_COVERED
-- 24h OAI/Atom: OAI 0 exact; Atom aggregate INCOMPLETE; source pair not closed; no coverage credit
-- 168h OAI/Atom: 6,512 exact / 2,592 unique; Atom 2,592; pair-equal; source-census only
-- SYS-first: 410 high-signal / 384 unclassified
-- Main trunk: 46/46 queries; reverse /abs 18/18; Robion regression route HTTP 200
-- Candidate evidence: inspected; implementation/reproduction gates remain open
-- Promotions: 0 new (2 cumulative)
-- PDF manifest: 887 valid / 3 pending / 0 invalid
-- [Hourly report](hourly/2026-12-02-0329.md)
+- Coverage: PARTIAL / IN_PROGRESS; no coverage credit.
+- 24h OAI/Atom: OAI 0 exact; Atom HTTP 403 / INCOMPLETE; NOT_COVERED.
+- 168h OAI/Atom: OAI 6,379 exact / 2,535 unique; Atom HTTP 403 / INCOMPLETE; OAI-only source census.
+- SYS-first: 401 high-signal / 375 unclassified; official /new HTML 1,223 unique IDs, 67 SYS-first leads / 65 new.
+- Main trunk: API query retry deferred after prior 10/10 HTTP 403; reverse /abs 18/18 HTTP 200; Robion seed HTTP 200.
+- Candidate PDFs: 10/10 full text inspected; 0 formal promotions (2 cumulative).
+- PDF manifest: 890 valid / 3 pending / 0 invalid; paper manifest 419 rows.
+- [Hourly report](hourly/2026-12-02-0627.md)
 
 # Scan Status
 
