@@ -1,15 +1,14 @@
 {
-  "checkpoint_id": "PHYSICAL_AI_SERVING_20261130_0459_CURRENT_RUNb931825f_S20261129T205906Z",
-  "generated_beijing": "2026-11-30T06:17:41+08:00",
-  "run_id": "b931825f-4b64-8330-a75c-30c73058bc59",
-  "run_instance_started_at_utc": "2026-11-29T20:59:06.216755Z",
-  "run_registry_status": "source_checkpoint_published_after_followup_sync",
+  "checkpoint_id": "PHYSICAL_AI_SERVING_20261202_0329_CURRENT_RUN9cf65dfb_S20261201T192903Z",
+  "generated_beijing": "2026-12-02T03:52:53+08:00",
+  "run_id": "9cf65dfb-4ab0-8323-9e78-ab75d180f6a2",
+  "run_instance_started_at_utc": "2026-12-01T19:29:03.467371Z",
   "coverage": {
     "rolling_24h": {
-      "status": "NOT_COVERED_ZERO_EXACT_WINDOW",
+      "status": "NOT_COVERED_IN_PROGRESS_SOURCE_PAIR_NOT_CLOSED",
       "window_utc": [
-        "2026-11-28T20:59:06.216755+00:00",
-        "2026-11-29T20:59:06.216755+00:00"
+        "2026-11-30T19:29:03.467371+00:00",
+        "2026-12-01T19:29:03.467371+00:00"
       ],
       "oai_status": "PASS",
       "oai_exact": 0,
@@ -17,19 +16,31 @@
       "atom_status": "INCOMPLETE",
       "atom_unique": 0,
       "pair_sets_equal": true,
-      "official_date_filter_fallback": "PENDING",
+      "category_sets_equal": true,
+      "official_new_fallback": "REACHABLE_5_CATEGORIES_1332_ENTRIES_262_UNIQUE_IDS",
+      "official_abs_history": "60_OF_60_HTTP_200_AND_PARSED",
+      "newest_sampled_latest_version_utc": "2026-11-30T18:59:48Z",
+      "minutes_before_window_start": 29.26,
       "coverage_credit": false,
       "source_census_pass": false
     },
     "rolling_168h": {
       "status": "PASS_SOURCE_CENSUS_ONLY",
       "window_utc": [
-        "2026-11-22T20:59:06.216755+00:00",
-        "2026-11-29T20:59:06.216755+00:00"
+        "2026-11-24T19:29:03.467371+00:00",
+        "2026-12-01T19:29:03.467371+00:00"
       ],
-      "oai_unique": 1594,
-      "atom_unique": 1594,
+      "oai_exact": 6512,
+      "oai_unique": 2592,
+      "atom_unique": 2592,
       "sets_equal": true,
+      "per_category": {
+        "cs.DC": 123,
+        "cs.AR": 94,
+        "cs.PF": 24,
+        "cs.RO": 742,
+        "cs.LG": 1800
+      },
       "coverage_credit": false,
       "source_census_pass": true
     },
@@ -38,51 +49,53 @@
       "last_good_preserved": true
     },
     "main_trunk": {
-      "status": "PENDING_NOT_EXECUTED",
+      "status": "PASS_46_OF_46_MAIN_TRUNK_SOURCE_ROUTE_ONLY",
       "query_total": 46,
-      "query_pass": 0,
+      "query_pass": 46,
       "query_failed": 0,
+      "unique_query_result_ids": 390,
+      "unique_not_in_direct_census": 187,
+      "reverse_abs_requested": 18,
+      "reverse_abs_http200": 18,
+      "robion_2609_12075_regression": "PASS_HTTP_200",
       "coverage_credit": false
     },
     "cs_lg": {
-      "unique": 1073,
-      "crosslisted_with_mandatory": 90,
+      "unique": 1800,
+      "crosslisted_with_mandatory": 171,
+      "cs_lg_only": 1629,
       "coverage_credit": false
     },
     "sys_first": {
-      "unique_ids": 1594,
-      "high_signal": 269,
-      "unclassified": 267,
-      "robion_2609_12075_regression": "PASS"
+      "unique_ids": 2592,
+      "high_signal": 410,
+      "unclassified": 384,
+      "semantic_coverage": "OPEN"
     }
   },
   "candidate_evidence": {
-    "semantic_classification": "OPEN",
-    "main_trunk_reverse_neighborhood": "PENDING",
+    "kercolle": "SIMULATION_ONLY_NO_AUTHOR_LINKED_REPOSITORY",
+    "streaming_wam": "AUTHOR_LINKED_APACHE_2_REPOSITORY_AND_TEST_SUITE_PRESENT_NOT_EXECUTED",
+    "harnesspai": "REPOSITORY_VERIFIED_STANDALONE_LICENSE_HTTP_404",
+    "resque": "FULLTEXT_INSPECTED_REPOSITORY_AND_REPRODUCTION_GATE_OPEN",
     "formal_promotions": 0
   },
   "manifests": {
-    "paper_canonical_records": 417,
-    "paper_raw_rows": 418,
-    "pdf_downloads": 881,
-    "pdf_valid": 868,
+    "paper_canonical_records": 419,
+    "pdf_downloads": 900,
+    "pdf_valid": 887,
     "pdf_pending": 3,
     "pdf_invalid": 0
   },
   "formal_promotions": 0,
+  "cumulative_formal_promotions": 2,
   "coverage_closed": false,
   "last_good_720h_preserved": true,
   "status": "PARTIAL_SOURCE_CENSUS_COMPLETE_SEMANTIC_RECALL_OPEN",
   "notes": [
-    "This is a partial source checkpoint, not full coverage certification.",
-    "OAI exact=0 and Atom INCOMPLETE do not establish 24h coverage.",
-    "The current 168h paired census is source-census evidence only; semantic, reverse-neighborhood, venue/project, and candidate gates remain open.",
-    "The automation run was recorded failed after this partial checkpoint; the automation remains enabled."
-  ],
-  "public_sync": {
-    "status": "PUBLIC_SYNC_VERIFIED",
-    "pending": false,
-    "verified_heartbeat_commit_sha": "20065c751df92833425490b2d92059be6f7d1210",
-    "verification_method": "independent HTTPS and SSH ls-remote"
-  }
+    "This is a partial checkpoint, not full coverage certification.",
+    "OAI exact=0 and Atom aggregate INCOMPLETE do not establish 24h coverage.",
+    "168h direct census is source-census evidence only; SYS-first semantic classification, candidate implementation/reproduction and broader serving-SLO gates remain open.",
+    "PDF manifest was reconciled after the 0329 scan to 887 valid, 3 pending, 0 invalid; no paper manifest mutation or promotion occurred."
+  ]
 }
