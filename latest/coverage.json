@@ -1,73 +1,69 @@
 {
-  "checkpoint_id": "PHYSICAL_AI_SERVING_20261202_2300_CURRENT_RUN3298dab8_S20261202T145902Z",
-  "generated_beijing": "2026-12-03T01:47:59+08:00",
-  "run_id": "3298dab8-0b78-8325-a845-638ebcf67b66",
-  "run_instance_started_at_utc": "2026-12-02T14:59:02.648301Z",
+  "checkpoint_id": "PHYSICAL_AI_SERVING_20261203_0500_CURRENT_RUN9e4b718f_S20261202T210007Z",
+  "generated_beijing": "2026-12-03T05:50:24+08:00",
+  "run_id": "9e4b718f-9858-832d-9638-b545302fd191",
+  "run_instance_started_at_utc": "2026-12-02T21:00:07.856307Z",
   "same_run_id_started_at_mutation_chain_utc": [
-    "2026-12-02T14:59:02.648301Z"
+    "2026-12-02T21:00:07.856307Z"
   ],
   "same_run_id_started_at_mutation_count": 0,
   "coverage": {
     "rolling_24h": {
-      "status": "PASS_SOURCE_CENSUS_ONLY",
+      "status": "NOT_COVERED_IN_PROGRESS_SOURCE_PAIR_NOT_CLOSED",
       "window_utc": [
-        "2026-12-01T14:59:02.648301+00:00",
-        "2026-12-02T14:59:02.648301+00:00"
+        "2026-12-01T21:00:07.856307+00:00",
+        "2026-12-02T21:00:07.856307+00:00"
       ],
       "oai_status": "PASS",
-      "oai_exact": 361,
-      "oai_unique": 128,
-      "atom_status": "PASS",
+      "oai_exact": 0,
+      "oai_unique": 0,
+      "atom_status": "INCOMPLETE",
       "atom_pages": 5,
-      "atom_exact": 134,
-      "atom_unique": 128,
+      "atom_exact": 0,
+      "atom_unique": 0,
       "per_category": {
-        "cs.DC": 6,
-        "cs.AR": 1,
-        "cs.PF": 1,
-        "cs.RO": 38,
-        "cs.LG": 88
+        "cs.DC": 0,
+        "cs.AR": 0,
+        "cs.PF": 0,
+        "cs.RO": 0,
+        "cs.LG": 0
       },
       "coverage_credit": false,
       "official_new": {
         "pages_http200": 5,
         "parsed_entries": 798,
-        "html_unique_ids": 760
+        "html_unique_ids": 559
       },
       "official_abs": {
         "requested": 60,
-        "http200": 59,
-        "history_parsed": 59,
+        "http200": 60,
+        "history_parsed": 60,
         "newest_sampled_latest_version_utc": "2026-12-01T18:59:31+00:00",
-        "sampled_latest_versions_inside_24h": 59,
-        "minutes_before_window_start": 0
-      },
-      "atom_category_results": 134,
-      "pair_sets_equal": true
+        "sampled_latest_versions_inside_24h": 0,
+        "minutes_before_window_start": 120.61
+      }
     },
     "rolling_168h": {
       "status": "PASS_SOURCE_CENSUS_ONLY",
       "window_utc": [
-        "2026-11-25T14:59:02.648301+00:00",
-        "2026-12-02T14:59:02.648301+00:00"
+        "2026-11-25T21:00:07.856307+00:00",
+        "2026-12-02T21:00:07.856307+00:00"
       ],
       "oai_status": "PASS",
-      "oai_exact": 7372,
-      "oai_unique": 2895,
+      "oai_exact": 6941,
+      "oai_unique": 2693,
       "atom_status": "PASS",
-      "atom_pages": 19,
-      "atom_exact": 3095,
-      "atom_unique": 2895,
+      "atom_pages": 17,
+      "atom_exact": 2882,
+      "atom_unique": 2693,
       "per_category": {
-        "cs.DC": 148,
-        "cs.AR": 87,
-        "cs.PF": 28,
-        "cs.RO": 830,
-        "cs.LG": 2002
+        "cs.DC": 137,
+        "cs.AR": 81,
+        "cs.PF": 27,
+        "cs.RO": 779,
+        "cs.LG": 1858
       },
-      "coverage_credit": false,
-      "atom_category_results": 3095,
-      "pair_sets_equal": true
+      "coverage_credit": false
     },
     "rolling_720h": {
       "status": "LAST_GOOD_PRESERVED_NOT_REFRESHED",
@@ -75,39 +71,37 @@
     },
     "cs_lg": {
       "24h": {
-        "crosslisted": 5,
-        "only": 83,
+        "crosslisted": 0,
+        "only": 0,
         "physical_systems_candidates": 0
       },
       "168h": {
-        "crosslisted": 174,
-        "only": 1828,
-        "physical_systems_candidates": 29
+        "crosslisted": 164,
+        "only": 1694,
+        "physical_systems_candidates": 27
       },
-      "status": "PASS_SOURCE_CENSUS_ONLY_COVERAGE_OPEN",
+      "status": "IN_PROGRESS",
       "coverage_credit": false
     },
     "sys_first": {
       "24h": {
-        "high_signal": 22,
-        "unclassified": 20
+        "high_signal": 0,
+        "unclassified": 0
       },
       "168h": {
-        "high_signal": 442,
-        "unclassified": 416
+        "high_signal": 409,
+        "unclassified": 387
       },
       "semantic_coverage": "OPEN"
     },
     "main_trunk": {
       "query_total": 46,
-      "query_pass": 20,
-      "query_failed": 26,
+      "query_pass": 41,
+      "query_failed": 5,
       "reverse_abs_http200": 18,
       "robion_seed_http": 200,
-      "coverage_credit": false,
-      "status": "PARTIAL"
-    },
-    "status": "PAIRED_SOURCE_CENSUS_PASS_SEMANTIC_RECALL_OPEN"
+      "coverage_credit": false
+    }
   },
   "candidate_evidence": {
     "w2a4": "PDF_FULLTEXT_INSPECTED; MIT_IMPLEMENTATION_REPOSITORY_FOUND; NOT_PROMOTED",
@@ -135,14 +129,13 @@
   "cumulative_formal_promotions": 2,
   "coverage_closed": false,
   "last_good_720h_preserved": true,
-  "status": "PARTIAL_SOURCE_CENSUS_COMPLETE_SEMANTIC_RECALL_OPEN",
+  "status": "PARTIAL_SOURCE_CENSUS_SEMANTIC_RECALL_OPEN",
   "notes": [
-    "OAI-PMH and direct Atom category ID sets match in both exact windows; 24h Atom has 5 pages / 134 category results / 128 unique IDs, and 168h has 19 pages / 3,095 category results / 2,895 unique IDs.",
-    "The paired source-census gate passes, but no overall coverage credit is granted while semantic recall and main-trunk evidence remain incomplete.",
-    "Main-trunk replay: 20/46 queries passed and 26 failed with HTTP 403/429; reverse /abs checks passed 18/18, including Robion arXiv:2609.12075.",
-    "Official /new, /abs and HTML routes provide partial first-party fallback evidence; SEARCHED is not COVERED.",
-    "Nine new candidate /abs and /html records were inspected; three bounded PDF headers are valid, but full PDF/code/reproduction gates remain open.",
-    "Candidate PDF/full-text hashes were revalidated 5/5; canonical paper and PDF manifests were not mutated.",
+    "OAI/Atom exact-window census status: 24h NOT_COVERED_IN_PROGRESS_SOURCE_PAIR_NOT_CLOSED; 168h PASS_SOURCE_CENSUS_ONLY. Source-census-only status does not close semantic or main-trunk coverage.",
+    "Direct Atom category status: 24h INCOMPLETE; 168h PASS; observed HTTP codes: []",
+    "The rolling-24h-zero / 168h-nonzero timestamp anomaly condition is True; first-party classification=SOURCE_TIMESTAMP_OR_ENDPOINT_ANOMALY.",
+    "Official /new, /abs and HTML are partial first-party fallback evidence, not paired coverage.",
+    "Candidate PDF/full-text hashes were revalidated; canonical manifests were not mutated.",
     "KerColle, Streaming-WAM and HarnessPAI remain unpromoted; reproduction and serving evidence gates remain open."
   ]
 }

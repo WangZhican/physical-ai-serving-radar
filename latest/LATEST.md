@@ -1,9 +1,7 @@
 # Physical AI Serving Radar
 
-- Latest checkpoint: PHYSICAL_AI_SERVING_20261202_2300_CURRENT_RUN3298dab8_S20261202T145902Z
-- Generated: 2026-12-03T01:47:59+08:00
-- Status: paired OAI/Atom source census PASS in both windows; semantic/main-trunk coverage open; formal promotions 0
-- Latest hourly report: hourly/2026-12-02-2300.md
-- Rolling 24h: OAI 361 exact / 128 unique; Atom 5 pages / 134 category results / 128 unique; category ID sets match.
-- Rolling 168h: OAI 7,372 exact / 2,895 unique; Atom 19 pages / 3,095 category results / 2,895 unique; category ID sets match.
-- Overall coverage credit: none; semantic recall and main-trunk coverage remain open.
+- Latest checkpoint: PHYSICAL_AI_SERVING_20261203_0500_CURRENT_RUN9e4b718f_S20261202T210007Z
+- Generated: 2026-12-03T05:50:24+08:00
+- Status: source coverage open; formal promotions 0
+- Latest hourly report: hourly/2026-12-03-0500.md
+- OAI exact-window counts: 0 (24h), 6941 (168h). Direct Atom status: INCOMPLETE / PASS; semantic and main-trunk coverage remain open.
