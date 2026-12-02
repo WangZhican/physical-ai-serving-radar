@@ -1,76 +1,107 @@
 {
-  "checkpoint_id": "PHYSICAL_AI_SERVING_20261202_0627_CURRENT_RUNea2df0d9_S20261201T222708Z",
-  "generated_beijing": "2026-12-02T06:50:11+08:00",
-  "run_id": "ea2df0d9-d698-8332-b7e3-efe4618b672d",
-  "run_instance_started_at_utc": "2026-12-01T22:27:08.654438Z",
+  "checkpoint_id": "PHYSICAL_AI_SERVING_20261202_1231_CURRENT_RUN4c214dd7_S20261202T043102Z",
+  "generated_beijing": "2026-12-02T12:50:06+08:00",
+  "run_id": "4c214dd7-9c10-8322-82aa-b79110e1cc65",
+  "run_instance_started_at_utc": "2026-12-02T04:31:02.417896Z",
+  "same_run_id_started_at_mutation_chain_utc": [
+    "2026-12-02T04:03:25.646111Z",
+    "2026-12-02T04:31:02.417896Z"
+  ],
+  "same_run_id_started_at_mutation_count": 1,
   "coverage": {
     "rolling_24h": {
-      "status": "NOT_COVERED_IN_PROGRESS_SOURCE_PAIR_NOT_CLOSED",
+      "status": "IN_PROGRESS_SOURCE_PAIR_NOT_CLOSED",
       "window_utc": [
-        "2026-11-30T22:27:08.654438+00:00",
-        "2026-12-01T22:27:08.654438+00:00"
+        "2026-12-01T04:31:02.417896+00:00",
+        "2026-12-02T04:31:02.417896+00:00"
       ],
       "oai_status": "PASS",
-      "oai_exact": 0,
-      "oai_unique": 0,
+      "oai_exact": 807,
+      "oai_unique": 304,
       "atom_status": "INCOMPLETE_HTTP_403",
+      "atom_pages": 0,
+      "atom_exact": 0,
       "atom_unique": 0,
-      "pair_sets_equal": false,
-      "category_sets_equal": false,
-      "official_new_fallback": "5_CATEGORIES_HTTP200_1332_ENTRIES_INDEPENDENT_HTML_1223_UNIQUE_IDS",
-      "official_abs_history": "60_OF_60_HTTP200_AND_HISTORY_PARSED",
-      "newest_sampled_latest_version_utc": "2026-11-30T18:59:48Z",
-      "minutes_before_window_start": 207.34,
-      "sampled_latest_versions_inside_24h": 0,
-      "coverage_credit": false,
-      "source_census_pass": false
-    },
-    "rolling_168h": {
-      "status": "IN_PROGRESS_OAI_SOURCE_CENSUS_ONLY_ATOM_HTTP403",
-      "window_utc": [
-        "2026-11-24T22:27:08.654438+00:00",
-        "2026-12-01T22:27:08.654438+00:00"
-      ],
-      "oai_exact": 6379,
-      "oai_unique": 2535,
-      "atom_unique": 0,
-      "sets_equal": false,
       "per_category": {
-        "cs.DC": 122,
-        "cs.AR": 90,
-        "cs.PF": 22,
-        "cs.RO": 731,
-        "cs.LG": 1757
+        "cs.DC": 15,
+        "cs.AR": 8,
+        "cs.PF": 3,
+        "cs.RO": 104,
+        "cs.LG": 187
       },
       "coverage_credit": false,
-      "source_census_pass": false
+      "official_new": {
+        "pages_http200": 5,
+        "parsed_entries": 1332,
+        "html_unique_ids": 1223
+      },
+      "official_abs": {
+        "requested": 60,
+        "http200": 46,
+        "history_parsed": 46,
+        "newest_sampled_latest_version_utc": "2026-12-01T15:33:10+00:00",
+        "sampled_latest_versions_inside_24h": 44,
+        "minutes_before_window_start": 0
+      }
+    },
+    "rolling_168h": {
+      "status": "IN_PROGRESS_SOURCE_PAIR_NOT_CLOSED",
+      "window_utc": [
+        "2026-11-25T04:31:02.417896+00:00",
+        "2026-12-02T04:31:02.417896+00:00"
+      ],
+      "oai_status": "PASS",
+      "oai_exact": 7701,
+      "oai_unique": 3028,
+      "atom_status": "INCOMPLETE_HTTP_403",
+      "atom_pages": 0,
+      "atom_exact": 0,
+      "atom_unique": 0,
+      "per_category": {
+        "cs.DC": 154,
+        "cs.AR": 97,
+        "cs.PF": 27,
+        "cs.RO": 877,
+        "cs.LG": 2083
+      },
+      "coverage_credit": false
     },
     "rolling_720h": {
       "status": "LAST_GOOD_PRESERVED_NOT_REFRESHED",
       "last_good_preserved": true
     },
-    "main_trunk": {
-      "status": "API_QUERY_DEFERRED_AFTER_PRIOR_HTTP403_REVERSE_ABS_PASS",
-      "query_total": 0,
-      "query_pass": 0,
-      "query_failed": 0,
-      "reverse_abs_requested": 18,
-      "reverse_abs_http200": 18,
-      "robion_2609_12075_regression": "PASS_HTTP_200",
-      "coverage_credit": false
-    },
     "cs_lg": {
-      "unique": 1757,
-      "crosslisted_with_mandatory": 167,
-      "cs_lg_only": 1590,
-      "atom_comparison": "INCOMPLETE_HTTP403",
+      "24h": {
+        "crosslisted": 13,
+        "only": 174,
+        "physical_systems_candidates": 7
+      },
+      "168h": {
+        "crosslisted": 184,
+        "only": 1899,
+        "physical_systems_candidates": 32
+      },
+      "status": "IN_PROGRESS_ATOM_INCOMPLETE",
       "coverage_credit": false
     },
     "sys_first": {
-      "unique_ids": 2535,
-      "high_signal": 401,
-      "unclassified": 375,
+      "24h": {
+        "high_signal": 54,
+        "unclassified": 52
+      },
+      "168h": {
+        "high_signal": 481,
+        "unclassified": 450
+      },
       "semantic_coverage": "OPEN"
+    },
+    "main_trunk": {
+      "query_total": 0,
+      "query_pass": 0,
+      "query_failed": 0,
+      "reverse_abs_http200": 18,
+      "robion_seed_http": 200,
+      "coverage_credit": false
     }
   },
   "candidate_evidence": {
@@ -79,14 +110,21 @@
     "millie2": "PDF_FULLTEXT_INSPECTED; 177B/1M_CONTEXT/12GB_PHONE_CLAIM_REQUIRES_REPRODUCTION",
     "adaptshift": "PDF_FULLTEXT_INSPECTED; AUTHOR_REPO_NOT_CONFIRMED",
     "vector_metadata_residency": "PDF_FULLTEXT_INSPECTED; HARDWARE_WATCHLIST",
-    "formal_promotions": 0
+    "formal_promotions": 0,
+    "streaming_wam": "FIRST_PARTY_ABS_HTML_PDF_AND_APACHE2_REPOSITORY_METADATA_VERIFIED; REPRODUCTION_PENDING",
+    "kercolle": "FIRST_PARTY_ABS_HTML_PDF_VERIFIED; NO_AUTHOR_REPOSITORY_OR_RTL; HARDWARE_VALIDATION_PENDING",
+    "harnesspai": "FIRST_PARTY_ABS_HTML_PDF_AND_PUBLIC_REPOSITORY_METADATA_VERIFIED; AGENT_HARNESS_NOT_SERVING_ENGINE",
+    "candidate_pdf_hash_revalidation": "5_OF_5_FULLTEXT_HASHES_REVALIDATED; NO_MANIFEST_MUTATION",
+    "cs_lg_only_leads": "DISCOVERY_ONLY; FIRST_PARTY_CLASSIFICATION_PENDING"
   },
   "manifests": {
     "paper_canonical_records": 419,
-    "pdf_downloads": 903,
-    "pdf_valid": 890,
+    "pdf_downloads": 917,
+    "pdf_valid": 904,
     "pdf_pending": 3,
-    "pdf_invalid": 0
+    "pdf_invalid": 0,
+    "paper_manifest_sha256": "64e712ab30fa5c75ff93c7108c4a119d718652db0bbc4f0b62db39bdeaaba1d0",
+    "pdf_manifest_sha256": "d4f408a1e9d5826858f7a99df62c25d06cbebe41848de1c0da710735ee9d2d09"
   },
   "formal_promotions": 0,
   "cumulative_formal_promotions": 2,
@@ -94,10 +132,11 @@
   "last_good_720h_preserved": true,
   "status": "PARTIAL_SOURCE_CENSUS_COMPLETE_SEMANTIC_RECALL_OPEN",
   "notes": [
-    "24h OAI exact=0 and direct Atom HTTP 403 do not establish coverage.",
-    "168h OAI census is incomplete as a paired source census because Atom direct is blocked; no coverage credit.",
-    "Official /new and /abs routes were used for discovery and timestamp diagnosis only.",
-    "10 PDFs/full texts inspected; no formal candidate promotion.",
-    "Public radar heartbeat is current only after this checkpoint is committed and remote master is independently verified."
+    "OAI exact-window results are nonzero in both windows; direct Atom is incomplete, so neither window receives coverage credit.",
+    "Atom direct route returned incomplete responses across the five mandatory categories; observed HTTP codes: [403]",
+    "The rolling-24h-zero / 168h-nonzero timestamp anomaly condition is not present.",
+    "Official /new, /abs and HTML are partial first-party fallback evidence, not paired coverage.",
+    "Five candidate PDF/full-text hashes were revalidated; canonical manifests were not mutated.",
+    "KerColle, Streaming-WAM and HarnessPAI remain unpromoted; reproduction and serving evidence gates remain open."
   ]
 }
