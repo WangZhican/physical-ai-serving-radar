@@ -1,38 +1,39 @@
 {
-  "checkpoint_id": "PHYSICAL_AI_SERVING_20261202_1404_CURRENT_RUN7eb775f0_S20261202T060452Z",
-  "generated_beijing": "2026-12-02T14:23:53+08:00",
-  "run_id": "7eb775f0-fcfc-8324-8ff6-3bc9e9c2626c",
-  "run_instance_started_at_utc": "2026-12-02T06:04:52.031732Z",
+  "checkpoint_id": "PHYSICAL_AI_SERVING_20261202_1535_CURRENT_RUNd60114db_S20261202T073046Z",
+  "generated_beijing": "2026-12-02T15:57:50+08:00",
+  "run_id": "d60114db-e850-832f-9834-411237182cec",
+  "run_instance_started_at_utc": "2026-12-02T07:30:46.072988Z",
   "same_run_id_started_at_mutation_chain_utc": [
-    "2026-12-02T06:04:52.031732Z"
+    "2026-12-02T07:03:18.722467Z",
+    "2026-12-02T07:30:46.072988Z"
   ],
-  "same_run_id_started_at_mutation_count": 0,
+  "same_run_id_started_at_mutation_count": 1,
   "coverage": {
     "rolling_24h": {
       "status": "IN_PROGRESS_SOURCE_PAIR_NOT_CLOSED",
       "window_utc": [
-        "2026-12-01T06:04:52.031732+00:00",
-        "2026-12-02T06:04:52.031732+00:00"
+        "2026-12-01T07:30:46.072988+00:00",
+        "2026-12-02T07:30:46.072988+00:00"
       ],
       "oai_status": "PASS",
-      "oai_exact": 1154,
-      "oai_unique": 427,
+      "oai_exact": 1027,
+      "oai_unique": 387,
       "atom_status": "INCOMPLETE",
       "atom_pages": 0,
       "atom_exact": 0,
       "atom_unique": 0,
       "per_category": {
         "cs.DC": 19,
-        "cs.AR": 9,
+        "cs.AR": 8,
         "cs.PF": 4,
-        "cs.RO": 143,
-        "cs.LG": 269
+        "cs.RO": 128,
+        "cs.LG": 244
       },
       "coverage_credit": false,
       "official_new": {
         "pages_http200": 5,
-        "parsed_entries": 1332,
-        "html_unique_ids": 1223
+        "parsed_entries": 798,
+        "html_unique_ids": 760
       },
       "official_abs": {
         "requested": 60,
@@ -46,22 +47,22 @@
     "rolling_168h": {
       "status": "IN_PROGRESS_SOURCE_PAIR_NOT_CLOSED",
       "window_utc": [
-        "2026-11-25T06:04:52.031732+00:00",
-        "2026-12-02T06:04:52.031732+00:00"
+        "2026-11-25T07:30:46.072988+00:00",
+        "2026-12-02T07:30:46.072988+00:00"
       ],
       "oai_status": "PASS",
-      "oai_exact": 7906,
-      "oai_unique": 3091,
+      "oai_exact": 7839,
+      "oai_unique": 3071,
       "atom_status": "INCOMPLETE",
       "atom_pages": 0,
       "atom_exact": 0,
       "atom_unique": 0,
       "per_category": {
-        "cs.DC": 157,
-        "cs.AR": 96,
+        "cs.DC": 156,
+        "cs.AR": 95,
         "cs.PF": 28,
-        "cs.RO": 891,
-        "cs.LG": 2129
+        "cs.RO": 886,
+        "cs.LG": 2116
       },
       "coverage_credit": false
     },
@@ -71,13 +72,13 @@
     },
     "cs_lg": {
       "24h": {
-        "crosslisted": 16,
-        "only": 253,
-        "physical_systems_candidates": 7
+        "crosslisted": 15,
+        "only": 229,
+        "physical_systems_candidates": 6
       },
       "168h": {
         "crosslisted": 184,
-        "only": 1945,
+        "only": 1932,
         "physical_systems_candidates": 32
       },
       "status": "IN_PROGRESS_ATOM_INCOMPLETE",
@@ -85,12 +86,12 @@
     },
     "sys_first": {
       "24h": {
-        "high_signal": 73,
-        "unclassified": 70
+        "high_signal": 63,
+        "unclassified": 60
       },
       "168h": {
-        "high_signal": 487,
-        "unclassified": 455
+        "high_signal": 482,
+        "unclassified": 452
       },
       "semantic_coverage": "OPEN"
     },
@@ -135,7 +136,7 @@
     "Atom direct route returned incomplete responses across the five mandatory categories; observed HTTP codes: [403]",
     "The rolling-24h-zero / 168h-nonzero timestamp anomaly condition is not present.",
     "Official /new, /abs and HTML are partial first-party fallback evidence, not paired coverage.",
-    "Five candidate PDF/full-text hashes were revalidated; canonical manifests were not mutated.",
+    "Candidate PDF/full-text hashes were revalidated; canonical manifests were not mutated.",
     "KerColle, Streaming-WAM and HarnessPAI remain unpromoted; reproduction and serving evidence gates remain open."
   ]
 }
