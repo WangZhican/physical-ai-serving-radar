@@ -1,18 +1,18 @@
 {
-  "checkpoint_id": "PHYSICAL_AI_SERVING_20261203_0500_CURRENT_RUN9e4b718f_S20261202T210007Z",
-  "generated_beijing": "2026-12-03T05:50:24+08:00",
-  "run_id": "9e4b718f-9858-832d-9638-b545302fd191",
-  "run_instance_started_at_utc": "2026-12-02T21:00:07.856307Z",
+  "checkpoint_id": "PHYSICAL_AI_SERVING_20261203_0600_CURRENT_RUNacab8a3b_S20261202T215526Z",
+  "generated_beijing": "2026-12-03T06:22:07+08:00",
+  "run_id": "acab8a3b-edc8-8324-9acf-d312ee624ac4",
+  "run_instance_started_at_utc": "2026-12-02T21:55:26.723270Z",
   "same_run_id_started_at_mutation_chain_utc": [
-    "2026-12-02T21:00:07.856307Z"
+    "2026-12-02T21:55:26.723270Z"
   ],
   "same_run_id_started_at_mutation_count": 0,
   "coverage": {
     "rolling_24h": {
       "status": "NOT_COVERED_IN_PROGRESS_SOURCE_PAIR_NOT_CLOSED",
       "window_utc": [
-        "2026-12-01T21:00:07.856307+00:00",
-        "2026-12-02T21:00:07.856307+00:00"
+        "2026-12-01T21:55:26.723270+00:00",
+        "2026-12-02T21:55:26.723270+00:00"
       ],
       "oai_status": "PASS",
       "oai_exact": 0,
@@ -32,7 +32,7 @@
       "official_new": {
         "pages_http200": 5,
         "parsed_entries": 798,
-        "html_unique_ids": 559
+        "html_unique_ids": 760
       },
       "official_abs": {
         "requested": 60,
@@ -40,28 +40,28 @@
         "history_parsed": 60,
         "newest_sampled_latest_version_utc": "2026-12-01T18:59:31+00:00",
         "sampled_latest_versions_inside_24h": 0,
-        "minutes_before_window_start": 120.61
+        "minutes_before_window_start": 175.93
       }
     },
     "rolling_168h": {
       "status": "PASS_SOURCE_CENSUS_ONLY",
       "window_utc": [
-        "2026-11-25T21:00:07.856307+00:00",
-        "2026-12-02T21:00:07.856307+00:00"
+        "2026-11-25T21:55:26.723270+00:00",
+        "2026-12-02T21:55:26.723270+00:00"
       ],
       "oai_status": "PASS",
-      "oai_exact": 6941,
-      "oai_unique": 2693,
+      "oai_exact": 6914,
+      "oai_unique": 2678,
       "atom_status": "PASS",
       "atom_pages": 17,
-      "atom_exact": 2882,
-      "atom_unique": 2693,
+      "atom_exact": 2867,
+      "atom_unique": 2678,
       "per_category": {
-        "cs.DC": 137,
+        "cs.DC": 136,
         "cs.AR": 81,
         "cs.PF": 27,
-        "cs.RO": 779,
-        "cs.LG": 1858
+        "cs.RO": 777,
+        "cs.LG": 1846
       },
       "coverage_credit": false
     },
@@ -77,7 +77,7 @@
       },
       "168h": {
         "crosslisted": 164,
-        "only": 1694,
+        "only": 1682,
         "physical_systems_candidates": 27
       },
       "status": "IN_PROGRESS",
@@ -89,16 +89,16 @@
         "unclassified": 0
       },
       "168h": {
-        "high_signal": 409,
-        "unclassified": 387
+        "high_signal": 407,
+        "unclassified": 385
       },
       "semantic_coverage": "OPEN"
     },
     "main_trunk": {
       "query_total": 46,
-      "query_pass": 41,
-      "query_failed": 5,
-      "reverse_abs_http200": 18,
+      "query_pass": 43,
+      "query_failed": 3,
+      "reverse_abs_http200": 16,
       "robion_seed_http": 200,
       "coverage_credit": false
     }
