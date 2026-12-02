@@ -1,12 +1,12 @@
 # Scan Status
 
-- Checkpoint: PHYSICAL_AI_SERVING_20261202_1535_CURRENT_RUNd60114db_S20261202T073046Z
-- Generated: 2026-12-02T15:57:50+08:00
-- Run ID: d60114db-e850-832f-9834-411237182cec
+- Checkpoint: PHYSICAL_AI_SERVING_20261202_2300_CURRENT_RUN3298dab8_S20261202T145902Z
+- Generated: 2026-12-02T23:38:42+08:00
+- Run ID: 3298dab8-0b78-8325-a845-638ebcf67b66
 - State: CHECKPOINT_SEALED_COVERAGE_OPEN
-- 24h coverage: IN_PROGRESS_SOURCE_PAIR_NOT_CLOSED
-- 168h coverage: IN_PROGRESS_SOURCE_PAIR_NOT_CLOSED
-- OAI exact-window: 1027 / 7839
-- Direct Atom: incomplete; HTTP codes [403]
+- 24h coverage: PASS_SOURCE_CENSUS_ONLY
+- 168h coverage: PASS_SOURCE_CENSUS_ONLY
+- OAI exact-window: 361 / 7372
+- Direct Atom: incomplete; HTTP codes []
 - Formal promotions: 0
 - Next: retry paired OAI/Atom source census and continue first-party candidate classification.
