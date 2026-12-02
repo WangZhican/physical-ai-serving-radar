@@ -1,33 +1,32 @@
 {
-  "checkpoint_id": "PHYSICAL_AI_SERVING_20261202_1231_CURRENT_RUN4c214dd7_S20261202T043102Z",
-  "generated_beijing": "2026-12-02T12:50:06+08:00",
-  "run_id": "4c214dd7-9c10-8322-82aa-b79110e1cc65",
-  "run_instance_started_at_utc": "2026-12-02T04:31:02.417896Z",
+  "checkpoint_id": "PHYSICAL_AI_SERVING_20261202_1404_CURRENT_RUN7eb775f0_S20261202T060452Z",
+  "generated_beijing": "2026-12-02T14:23:53+08:00",
+  "run_id": "7eb775f0-fcfc-8324-8ff6-3bc9e9c2626c",
+  "run_instance_started_at_utc": "2026-12-02T06:04:52.031732Z",
   "same_run_id_started_at_mutation_chain_utc": [
-    "2026-12-02T04:03:25.646111Z",
-    "2026-12-02T04:31:02.417896Z"
+    "2026-12-02T06:04:52.031732Z"
   ],
-  "same_run_id_started_at_mutation_count": 1,
+  "same_run_id_started_at_mutation_count": 0,
   "coverage": {
     "rolling_24h": {
       "status": "IN_PROGRESS_SOURCE_PAIR_NOT_CLOSED",
       "window_utc": [
-        "2026-12-01T04:31:02.417896+00:00",
-        "2026-12-02T04:31:02.417896+00:00"
+        "2026-12-01T06:04:52.031732+00:00",
+        "2026-12-02T06:04:52.031732+00:00"
       ],
       "oai_status": "PASS",
-      "oai_exact": 807,
-      "oai_unique": 304,
-      "atom_status": "INCOMPLETE_HTTP_403",
+      "oai_exact": 1154,
+      "oai_unique": 427,
+      "atom_status": "INCOMPLETE",
       "atom_pages": 0,
       "atom_exact": 0,
       "atom_unique": 0,
       "per_category": {
-        "cs.DC": 15,
-        "cs.AR": 8,
-        "cs.PF": 3,
-        "cs.RO": 104,
-        "cs.LG": 187
+        "cs.DC": 19,
+        "cs.AR": 9,
+        "cs.PF": 4,
+        "cs.RO": 143,
+        "cs.LG": 269
       },
       "coverage_credit": false,
       "official_new": {
@@ -37,32 +36,32 @@
       },
       "official_abs": {
         "requested": 60,
-        "http200": 46,
-        "history_parsed": 46,
-        "newest_sampled_latest_version_utc": "2026-12-01T15:33:10+00:00",
-        "sampled_latest_versions_inside_24h": 44,
+        "http200": 60,
+        "history_parsed": 60,
+        "newest_sampled_latest_version_utc": "2026-12-01T18:59:31+00:00",
+        "sampled_latest_versions_inside_24h": 60,
         "minutes_before_window_start": 0
       }
     },
     "rolling_168h": {
       "status": "IN_PROGRESS_SOURCE_PAIR_NOT_CLOSED",
       "window_utc": [
-        "2026-11-25T04:31:02.417896+00:00",
-        "2026-12-02T04:31:02.417896+00:00"
+        "2026-11-25T06:04:52.031732+00:00",
+        "2026-12-02T06:04:52.031732+00:00"
       ],
       "oai_status": "PASS",
-      "oai_exact": 7701,
-      "oai_unique": 3028,
-      "atom_status": "INCOMPLETE_HTTP_403",
+      "oai_exact": 7906,
+      "oai_unique": 3091,
+      "atom_status": "INCOMPLETE",
       "atom_pages": 0,
       "atom_exact": 0,
       "atom_unique": 0,
       "per_category": {
-        "cs.DC": 154,
-        "cs.AR": 97,
-        "cs.PF": 27,
-        "cs.RO": 877,
-        "cs.LG": 2083
+        "cs.DC": 157,
+        "cs.AR": 96,
+        "cs.PF": 28,
+        "cs.RO": 891,
+        "cs.LG": 2129
       },
       "coverage_credit": false
     },
@@ -72,13 +71,13 @@
     },
     "cs_lg": {
       "24h": {
-        "crosslisted": 13,
-        "only": 174,
+        "crosslisted": 16,
+        "only": 253,
         "physical_systems_candidates": 7
       },
       "168h": {
         "crosslisted": 184,
-        "only": 1899,
+        "only": 1945,
         "physical_systems_candidates": 32
       },
       "status": "IN_PROGRESS_ATOM_INCOMPLETE",
@@ -86,12 +85,12 @@
     },
     "sys_first": {
       "24h": {
-        "high_signal": 54,
-        "unclassified": 52
+        "high_signal": 73,
+        "unclassified": 70
       },
       "168h": {
-        "high_signal": 481,
-        "unclassified": 450
+        "high_signal": 487,
+        "unclassified": 455
       },
       "semantic_coverage": "OPEN"
     },
