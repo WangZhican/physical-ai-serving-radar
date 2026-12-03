@@ -2,11 +2,12 @@
   "checkpoint_id": "PHYSICAL_AI_SERVING_20261203_1257_CURRENT_RUNd906b373_S20261203T045728Z",
   "generated_beijing": "2026-12-03T14:02:33+08:00",
   "run_id": "d906b373-7170-8333-bea0-35cddc11640b",
-  "run_instance_started_at_utc": "2026-12-03T04:57:28.685163Z",
+  "run_instance_started_at_utc": "2026-12-03T05:54:27.535102Z",
   "same_run_id_started_at_mutation_chain_utc": [
-    "2026-12-03T04:57:28.685163Z"
+    "2026-12-03T04:57:28.685163Z",
+    "2026-12-03T05:54:27.535102Z"
   ],
-  "same_run_id_started_at_mutation_count": 0,
+  "same_run_id_started_at_mutation_count": 1,
   "coverage": {
     "rolling_24h": {
       "status": "PASS_SOURCE_CENSUS_ONLY",
@@ -44,20 +45,22 @@
       }
     },
     "rolling_168h": {
-      "status": "NOT_COVERED_IN_PROGRESS_SOURCE_PAIR_NOT_CLOSED",
+      "status": "NOT_COVERED_SOURCE_TIMEOUT",
       "window_utc": [
         "2026-11-26T04:57:28.685163+00:00",
         "2026-12-03T04:57:28.685163+00:00"
       ],
-      "oai_status": "MISSING",
-      "oai_exact": 0,
-      "oai_unique": 0,
+      "oai_status": "TIMEOUT_AFTER_180S",
+      "oai_exact": null,
+      "oai_unique": null,
       "atom_status": "PASS",
       "atom_pages": 19,
       "atom_exact": 3326,
       "atom_unique": 3108,
       "per_category": {},
-      "coverage_credit": false
+      "coverage_credit": false,
+      "oai_error": "HTTP_TIMEOUT at 180 seconds; no OAI-PMH response body",
+      "last_good_atom_preserved": true
     },
     "rolling_720h": {
       "status": "LAST_GOOD_PRESERVED_NOT_REFRESHED",
@@ -65,28 +68,34 @@
     },
     "cs_lg": {
       "24h": {
-        "crosslisted": 0,
-        "only": 0,
-        "physical_systems_candidates": 0
+        "status": "NOT_RUN_DEPENDENCY_READY",
+        "crosslisted": null,
+        "only": null,
+        "physical_systems_candidates": null,
+        "direct_atom_unique": 242
       },
       "168h": {
-        "crosslisted": 0,
-        "only": 0,
-        "physical_systems_candidates": 0
+        "status": "NOT_RUN_UPSTREAM_SOURCE_PAIR_BLOCKED",
+        "crosslisted": null,
+        "only": null,
+        "physical_systems_candidates": null,
+        "direct_atom_unique": 2139
       },
-      "status": "IN_PROGRESS",
+      "status": "IN_PROGRESS_24H_READY_168H_UPSTREAM_BLOCKED",
       "coverage_credit": false
     },
     "sys_first": {
       "24h": {
-        "high_signal": 0,
-        "unclassified": 0
+        "status": "NOT_RUN_DEPENDENCY_READY",
+        "high_signal": null,
+        "unclassified": null
       },
       "168h": {
-        "high_signal": 0,
-        "unclassified": 0
+        "status": "NOT_RUN_UPSTREAM_SOURCE_PAIR_BLOCKED",
+        "high_signal": null,
+        "unclassified": null
       },
-      "status": "IN_PROGRESS_NOT_RUN_UPSTREAM_SOURCE_PAIR_BLOCKED",
+      "status": "IN_PROGRESS_24H_READY_168H_UPSTREAM_BLOCKED",
       "semantic_coverage": "OPEN",
       "coverage_credit": false
     },
@@ -96,7 +105,19 @@
       "query_failed": 7,
       "reverse_abs_http200": 18,
       "robion_seed_http": 200,
-      "coverage_credit": false
+      "coverage_credit": false,
+      "status": "PARTIAL_46_TEMPLATES_DISCOVERY_ONLY",
+      "reverse_abs_requested": 18,
+      "reverse_abs_metadata_ok": 18
+    },
+    "candidate_fulltext": {
+      "requested": 5,
+      "fulltext_valid": 5,
+      "failed": [],
+      "formal_promotions": 0,
+      "first_party_abs_http200": 9,
+      "first_party_html_http200": 9,
+      "manifest_mutated": false
     }
   },
   "candidate_evidence": {
@@ -128,11 +149,51 @@
   "last_good_720h_preserved": true,
   "status": "PARTIAL_SOURCE_CENSUS_SEMANTIC_RECALL_OPEN",
   "notes": [
-    "OAI/Atom exact-window census status: 24h PASS_SOURCE_CENSUS_ONLY; 168h NOT_COVERED_IN_PROGRESS_SOURCE_PAIR_NOT_CLOSED. Source-census-only status does not close semantic or main-trunk coverage.",
+    "OAI/Atom exact-window census: 24h PASS_SOURCE_CENSUS_ONLY (OAI 969 exact/368 unique; Atom 368 unique); 168h OAI-PMH HTTP_TIMEOUT at 180s, Atom 3,108 unique retained as last-good; pair not closed, 168h NOT_COVERED.",
     "Direct Atom category status: 24h PASS; 168h PASS; observed HTTP codes: []",
-    "The rolling-24h-zero / 168h-nonzero timestamp anomaly condition is False; first-party classification=SOURCE_PAIR_NOT_CLOSED.",
+    "The rolling-24h-zero / 168h-nonzero anomaly condition is False: 24h OAI has 969 exact records and matches Atom's 368 unique IDs. The 168h OAI-PMH request timed out after 180s while Atom returned 3,108 unique IDs; source pair remains open.",
     "Official /new, /abs and HTML are partial first-party fallback evidence, not paired coverage.",
     "Candidate PDF/full-text hashes were revalidated; canonical manifests were not mutated.",
-    "KerColle, Streaming-WAM and HarnessPAI remain unpromoted; reproduction and serving evidence gates remain open."
-  ]
+    "KerColle, Streaming-WAM and HarnessPAI remain unpromoted; reproduction and serving evidence gates remain open.",
+    "24h cs.LG cross-list and SYS-first triage were not run despite being dependency-ready; complete them next. The 168h versions remain blocked by the OAI-PMH timeout until OAI/Atom ID sets reconcile. Counts are unavailable, not zero, and no coverage credit is granted."
+  ],
+  "started_at_utc": "2026-12-03T05:54:27.535102Z",
+  "run_identity_mutation": {
+    "status": "RECONCILED",
+    "original_started_at_utc": "2026-12-03T04:57:28.685163Z",
+    "latest_started_at_utc": "2026-12-03T05:54:27.535102Z",
+    "mutation_count": 1,
+    "registry_recorded_status": "failed",
+    "next_run_time": "2026-12-03T15:00:00+08:00",
+    "next_future_trigger_verified": true
+  },
+  "identity_reconciled_beijing": "2026-12-03T15:41:57+08:00",
+  "automation_liveness": {
+    "enabled": true,
+    "schedule_status": "active",
+    "recorded_status": "failed",
+    "current_run_id": "d906b373-7170-8333-bea0-35cddc11640b",
+    "current_run_started_at_utc": "2026-12-03T05:54:27.535102Z",
+    "current_run_completed_at_utc": "2026-12-03T06:19:28.651667Z",
+    "current_run_started_at_mutation_chain_utc": [
+      "2026-12-03T04:57:28.685163Z",
+      "2026-12-03T05:54:27.535102Z"
+    ],
+    "current_run_started_at_mutation_count": 1,
+    "current_run_status": "FAILED_RECOVERED",
+    "recovery_pipeline_status": "RECOVERY_PIPELINE_COMPLETE",
+    "next_run_time": "2026-12-03T15:00:00+08:00",
+    "next_future_trigger_scheduled": true,
+    "next_future_trigger_verified": true,
+    "next_trigger_status": "SCHEDULED_NEXT_HOURLY_SLOT_15:00_VERIFIED_BY_DISTINCT_RUN_e00da026_IN_PROGRESS",
+    "public_sync_status": "PENDING_VERIFICATION_AT_PUBLISH",
+    "public_sync_verified_current_checkpoint": false,
+    "public_sync_push_succeeded": false,
+    "public_sync_remote_master_sha_before_identity_reconciliation": "cbfdf7082e3fe9ccb24397db0a188b6c42f9fa44"
+  },
+  "public_sync_status": "PENDING_VERIFICATION_AT_PUBLISH",
+  "public_sync_verified_current_checkpoint": false,
+  "public_sync_push_succeeded": false,
+  "public_sync_verification_required": true,
+  "public_sync_remote_master_sha_before_identity_reconciliation": "cbfdf7082e3fe9ccb24397db0a188b6c42f9fa44"
 }

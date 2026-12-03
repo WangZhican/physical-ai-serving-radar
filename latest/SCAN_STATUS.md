@@ -10,3 +10,5 @@
 - Direct Atom: PASS / PASS; HTTP codes []; semantic/main-trunk coverage remains open.
 - Formal promotions: 0
 - Next: retry paired OAI/Atom source census and continue first-party candidate classification.
+
+Identity/recovery note: Run ID d906b373-7170-8333-bea0-35cddc11640b started_at mutation chain [2026-12-03T04:57:28.685163Z, 2026-12-03T05:54:27.535102Z] (count 1) was reconciled; scheduler recorded the run FAILED, while the recovery pipeline completed canonical local checkpoint reconciliation. Public identity-correction push and independent remote verification are pending. Automation remains enabled/active; 15:00 slot verified by distinct Run ID e00da026 (in progress); next future slot is 16:00 Beijing.
