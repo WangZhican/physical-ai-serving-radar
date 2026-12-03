@@ -1,66 +1,69 @@
 {
-  "checkpoint_id": "PHYSICAL_AI_SERVING_20261203_1257_CURRENT_RUNd906b373_S20261203T045728Z",
-  "generated_beijing": "2026-12-03T14:02:33+08:00",
-  "run_id": "d906b373-7170-8333-bea0-35cddc11640b",
-  "run_instance_started_at_utc": "2026-12-03T05:54:27.535102Z",
+  "checkpoint_id": "PHYSICAL_AI_SERVING_20261203_2130_CURRENT_RUN859af80c_S20261203T133056Z",
+  "generated_beijing": "2026-12-03T21:53:53+08:00",
+  "run_id": "859af80c-f8dc-8329-94d7-406505bd5557",
+  "run_instance_started_at_utc": "2026-12-03T13:30:56.891689Z",
   "same_run_id_started_at_mutation_chain_utc": [
-    "2026-12-03T04:57:28.685163Z",
-    "2026-12-03T05:54:27.535102Z"
+    "2026-12-03T13:30:56.891689Z"
   ],
-  "same_run_id_started_at_mutation_count": 1,
+  "same_run_id_started_at_mutation_count": 0,
   "coverage": {
     "rolling_24h": {
       "status": "PASS_SOURCE_CENSUS_ONLY",
       "window_utc": [
-        "2026-12-02T04:57:28.685163+00:00",
-        "2026-12-03T04:57:28.685163+00:00"
+        "2026-12-02T13:30:56.891689+00:00",
+        "2026-12-03T13:30:56.891689+00:00"
       ],
       "oai_status": "PASS",
-      "oai_exact": 969,
-      "oai_unique": 368,
+      "oai_exact": 406,
+      "oai_unique": 159,
       "atom_status": "PASS",
-      "atom_pages": 6,
-      "atom_exact": 397,
-      "atom_unique": 368,
+      "atom_pages": 5,
+      "atom_exact": 172,
+      "atom_unique": 159,
       "per_category": {
-        "cs.DC": 12,
-        "cs.AR": 17,
-        "cs.PF": 3,
-        "cs.RO": 123,
-        "cs.LG": 242
+        "cs.DC": 9,
+        "cs.AR": 9,
+        "cs.PF": 1,
+        "cs.RO": 47,
+        "cs.LG": 106
       },
       "coverage_credit": false,
       "official_new": {
         "pages_http200": 5,
         "parsed_entries": 626,
-        "html_unique_ids": 585
+        "html_unique_ids": 0
       },
       "official_abs": {
-        "requested": 9,
-        "http200": 9,
-        "history_parsed": 0,
-        "newest_sampled_latest_version_utc": null,
-        "sampled_latest_versions_inside_24h": 0,
-        "minutes_before_window_start": null
+        "requested": 60,
+        "http200": 60,
+        "history_parsed": 60,
+        "newest_sampled_latest_version_utc": "2026-12-02T18:59:56+00:00",
+        "sampled_latest_versions_inside_24h": 60,
+        "minutes_before_window_start": 0
       }
     },
     "rolling_168h": {
-      "status": "NOT_COVERED_SOURCE_TIMEOUT",
+      "status": "PASS_SOURCE_CENSUS_ONLY",
       "window_utc": [
-        "2026-11-26T04:57:28.685163+00:00",
-        "2026-12-03T04:57:28.685163+00:00"
+        "2026-11-26T13:30:56.891689+00:00",
+        "2026-12-03T13:30:56.891689+00:00"
       ],
-      "oai_status": "TIMEOUT_AFTER_180S",
-      "oai_exact": null,
-      "oai_unique": null,
+      "oai_status": "PASS",
+      "oai_exact": 7542,
+      "oai_unique": 2932,
       "atom_status": "PASS",
       "atom_pages": 19,
-      "atom_exact": 3326,
-      "atom_unique": 3108,
-      "per_category": {},
-      "coverage_credit": false,
-      "oai_error": "HTTP_TIMEOUT at 180 seconds; no OAI-PMH response body",
-      "last_good_atom_preserved": true
+      "atom_exact": 3141,
+      "atom_unique": 2932,
+      "per_category": {
+        "cs.DC": 148,
+        "cs.AR": 101,
+        "cs.PF": 30,
+        "cs.RO": 852,
+        "cs.LG": 2010
+      },
+      "coverage_credit": false
     },
     "rolling_720h": {
       "status": "LAST_GOOD_PRESERVED_NOT_REFRESHED",
@@ -68,56 +71,38 @@
     },
     "cs_lg": {
       "24h": {
-        "status": "NOT_RUN_DEPENDENCY_READY",
-        "crosslisted": null,
-        "only": null,
-        "physical_systems_candidates": null,
-        "direct_atom_unique": 242
+        "crosslisted": 10,
+        "only": 96,
+        "physical_systems_candidates": 0
       },
       "168h": {
-        "status": "NOT_RUN_UPSTREAM_SOURCE_PAIR_BLOCKED",
-        "crosslisted": null,
-        "only": null,
-        "physical_systems_candidates": null,
-        "direct_atom_unique": 2139
+        "crosslisted": 178,
+        "only": 1832,
+        "physical_systems_candidates": 26
       },
-      "status": "IN_PROGRESS_24H_READY_168H_UPSTREAM_BLOCKED",
+      "status": "PASS_SOURCE_CROSSLIST_DISCOVERY_ONLY",
       "coverage_credit": false
     },
     "sys_first": {
       "24h": {
-        "status": "NOT_RUN_DEPENDENCY_READY",
-        "high_signal": null,
-        "unclassified": null
+        "high_signal": 25,
+        "unclassified": 24
       },
       "168h": {
-        "status": "NOT_RUN_UPSTREAM_SOURCE_PAIR_BLOCKED",
-        "high_signal": null,
-        "unclassified": null
+        "high_signal": 452,
+        "unclassified": 429
       },
-      "status": "IN_PROGRESS_24H_READY_168H_UPSTREAM_BLOCKED",
+      "status": "IN_PROGRESS_NOT_RUN_UPSTREAM_SOURCE_PAIR_BLOCKED",
       "semantic_coverage": "OPEN",
       "coverage_credit": false
     },
     "main_trunk": {
-      "query_total": 46,
-      "query_pass": 39,
-      "query_failed": 7,
+      "query_total": 0,
+      "query_pass": 0,
+      "query_failed": 0,
       "reverse_abs_http200": 18,
       "robion_seed_http": 200,
-      "coverage_credit": false,
-      "status": "PARTIAL_46_TEMPLATES_DISCOVERY_ONLY",
-      "reverse_abs_requested": 18,
-      "reverse_abs_metadata_ok": 18
-    },
-    "candidate_fulltext": {
-      "requested": 5,
-      "fulltext_valid": 5,
-      "failed": [],
-      "formal_promotions": 0,
-      "first_party_abs_http200": 9,
-      "first_party_html_http200": 9,
-      "manifest_mutated": false
+      "coverage_credit": false
     }
   },
   "candidate_evidence": {
@@ -147,53 +132,13 @@
   "cumulative_formal_promotions": 2,
   "coverage_closed": false,
   "last_good_720h_preserved": true,
-  "status": "PARTIAL_SOURCE_CENSUS_SEMANTIC_RECALL_OPEN",
+  "status": "PAIRED_SOURCE_CENSUS_PASS_SEMANTIC_RECALL_OPEN",
   "notes": [
-    "OAI/Atom exact-window census: 24h PASS_SOURCE_CENSUS_ONLY (OAI 969 exact/368 unique; Atom 368 unique); 168h OAI-PMH HTTP_TIMEOUT at 180s, Atom 3,108 unique retained as last-good; pair not closed, 168h NOT_COVERED.",
+    "OAI/Atom exact-window census status: 24h PASS_SOURCE_CENSUS_ONLY; 168h PASS_SOURCE_CENSUS_ONLY. Source-census-only status does not close semantic or main-trunk coverage.",
     "Direct Atom category status: 24h PASS; 168h PASS; observed HTTP codes: []",
-    "The rolling-24h-zero / 168h-nonzero anomaly condition is False: 24h OAI has 969 exact records and matches Atom's 368 unique IDs. The 168h OAI-PMH request timed out after 180s while Atom returned 3,108 unique IDs; source pair remains open.",
+    "The rolling-24h-zero / 168h-nonzero timestamp anomaly condition is False; first-party classification=SOURCE_PAIR_NOT_CLOSED.",
     "Official /new, /abs and HTML are partial first-party fallback evidence, not paired coverage.",
     "Candidate PDF/full-text hashes were revalidated; canonical manifests were not mutated.",
-    "KerColle, Streaming-WAM and HarnessPAI remain unpromoted; reproduction and serving evidence gates remain open.",
-    "24h cs.LG cross-list and SYS-first triage were not run despite being dependency-ready; complete them next. The 168h versions remain blocked by the OAI-PMH timeout until OAI/Atom ID sets reconcile. Counts are unavailable, not zero, and no coverage credit is granted."
-  ],
-  "started_at_utc": "2026-12-03T05:54:27.535102Z",
-  "run_identity_mutation": {
-    "status": "RECONCILED",
-    "original_started_at_utc": "2026-12-03T04:57:28.685163Z",
-    "latest_started_at_utc": "2026-12-03T05:54:27.535102Z",
-    "mutation_count": 1,
-    "registry_recorded_status": "failed",
-    "next_run_time": "2026-12-03T15:00:00+08:00",
-    "next_future_trigger_verified": true
-  },
-  "identity_reconciled_beijing": "2026-12-03T15:41:57+08:00",
-  "automation_liveness": {
-    "enabled": true,
-    "schedule_status": "active",
-    "recorded_status": "failed",
-    "current_run_id": "d906b373-7170-8333-bea0-35cddc11640b",
-    "current_run_started_at_utc": "2026-12-03T05:54:27.535102Z",
-    "current_run_completed_at_utc": "2026-12-03T06:19:28.651667Z",
-    "current_run_started_at_mutation_chain_utc": [
-      "2026-12-03T04:57:28.685163Z",
-      "2026-12-03T05:54:27.535102Z"
-    ],
-    "current_run_started_at_mutation_count": 1,
-    "current_run_status": "FAILED_RECOVERED",
-    "recovery_pipeline_status": "RECOVERY_PIPELINE_COMPLETE",
-    "next_run_time": "2026-12-03T15:00:00+08:00",
-    "next_future_trigger_scheduled": true,
-    "next_future_trigger_verified": true,
-    "next_trigger_status": "SCHEDULED_NEXT_HOURLY_SLOT_15:00_VERIFIED_BY_DISTINCT_RUN_e00da026_IN_PROGRESS",
-    "public_sync_status": "PENDING_VERIFICATION_AT_PUBLISH",
-    "public_sync_verified_current_checkpoint": false,
-    "public_sync_push_succeeded": false,
-    "public_sync_remote_master_sha_before_identity_reconciliation": "cbfdf7082e3fe9ccb24397db0a188b6c42f9fa44"
-  },
-  "public_sync_status": "PENDING_VERIFICATION_AT_PUBLISH",
-  "public_sync_verified_current_checkpoint": false,
-  "public_sync_push_succeeded": false,
-  "public_sync_verification_required": true,
-  "public_sync_remote_master_sha_before_identity_reconciliation": "cbfdf7082e3fe9ccb24397db0a188b6c42f9fa44"
+    "KerColle, Streaming-WAM and HarnessPAI remain unpromoted; reproduction and serving evidence gates remain open."
+  ]
 }
