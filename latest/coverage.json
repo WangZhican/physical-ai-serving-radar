@@ -1,20 +1,24 @@
 {
-  "checkpoint_id": "PHYSICAL_AI_SERVING_20261206_0200_CURRENTRUN82373f39_S20261205T175949Z",
-  "generated_beijing": "2026-12-06T02:19:55+08:00",
-  "run_id": "82373f39-44f0-8330-8fae-0beeafbb703c",
-  "run_instance_started_at_utc": "2026-12-05T17:59:49.821055Z",
+  "checkpoint_id": "PHYSICAL_AI_SERVING_20261206_0226_CURRENTRUN82373f39_S20261205T182656Z",
+  "generated_beijing": "2026-12-06T02:48:46+08:00",
+  "source_run_id": "82373f39-44f0-8330-8fae-0beeafbb703c",
+  "source_run_started_at_utc": "2026-12-05T18:26:56.429513Z",
+  "executed_by_run_id": "78267d95-6c94-8327-ab11-7b303985da95",
+  "executed_by_run_started_at_utc": "2026-12-05T18:57:33.582760Z",
   "same_run_id_started_at_mutation_chain_utc": [
-    "2026-12-05T17:59:49.821055Z"
+    "2026-12-05T17:59:49.821055Z",
+    "2026-12-05T18:26:56.429513Z"
   ],
-  "same_run_id_started_at_mutation_count": 0,
+  "same_run_id_started_at_mutation_count": 1,
   "coverage": {
     "rolling_24h": {
       "status": "NOT_COVERED_ZERO_EXACT_WINDOW",
       "window_utc": [
-        "2026-12-04T17:59:49.821055+00:00",
-        "2026-12-05T17:59:49.821055+00:00"
+        "2026-12-04T18:26:56.429513+00:00",
+        "2026-12-05T18:26:56.429513+00:00"
       ],
       "oai_status": "PASS",
+      "oai_pages": 2,
       "oai_exact": 0,
       "oai_unique": 0,
       "atom_status": "INCOMPLETE",
@@ -28,41 +32,30 @@
         "cs.RO": 0,
         "cs.LG": 0
       },
-      "coverage_credit": false,
-      "official_new": {
-        "pages_http200": 5,
-        "parsed_entries": 609,
-        "html_unique_ids": 574
-      },
-      "official_abs": {
-        "requested": 60,
-        "http200": 49,
-        "history_parsed": 49,
-        "newest_sampled_latest_version_utc": "2026-12-03T18:59:55+00:00",
-        "sampled_latest_versions_inside_24h": 0,
-        "minutes_before_window_start": 1379.91
-      }
+      "coverage_credit": false
     },
     "rolling_168h": {
       "status": "PASS_SOURCE_CENSUS_ONLY",
       "window_utc": [
-        "2026-11-28T17:59:49.821055+00:00",
-        "2026-12-05T17:59:49.821055+00:00"
+        "2026-11-28T18:26:56.429513+00:00",
+        "2026-12-05T18:26:56.429513+00:00"
       ],
       "oai_status": "PASS",
-      "oai_exact": 6927,
-      "oai_unique": 2709,
+      "oai_pages": 9,
+      "oai_exact": 6919,
+      "oai_unique": 2707,
       "atom_status": "PASS",
       "atom_pages": 17,
-      "atom_exact": 2892,
-      "atom_unique": 2709,
+      "atom_exact": 2890,
+      "atom_unique": 2707,
       "per_category": {
-        "cs.DC": 141,
+        "cs.DC": 140,
         "cs.AR": 93,
         "cs.PF": 28,
-        "cs.RO": 799,
+        "cs.RO": 798,
         "cs.LG": 1831
       },
+      "id_sets_equal": true,
       "coverage_credit": false
     },
     "rolling_720h": {
@@ -89,30 +82,31 @@
         "unclassified": 0
       },
       "168h": {
-        "high_signal": 433,
-        "unclassified": 415
+        "high_signal": 431,
+        "unclassified": 413
       },
-      "status": "IN_PROGRESS_SEMANTIC_CLASSIFICATION_AND_IMPLEMENTATION_REVIEW_OPEN",
+      "status": "IN_PROGRESS_SEMANTIC_CLASSIFICATION_OPEN",
       "semantic_coverage": "OPEN",
+      "coverage_credit": false
+    },
+    "official_first_party": {
+      "new_status": "IN_PROGRESS_TIMEOUT",
+      "abs_status": "IN_PROGRESS_TIMEOUT",
+      "html_status": "NOT_ATTEMPTED_RUNTIME_CAP",
       "coverage_credit": false
     },
     "main_trunk": {
       "query_total": 46,
-      "query_pass": 0,
-      "query_failed": 0,
-      "rate_limit_retry": {
-        "attempted": null,
-        "pass": null,
-        "failed": null,
-        "http_codes": []
-      },
-      "reverse_abs_http200": 0,
+      "query_attempted": 0,
+      "query_pass": null,
+      "query_failed": null,
+      "reverse_abs_status": "IN_PROGRESS_TIMEOUT",
       "robion_seed_http": 200,
       "coverage_credit": false
     }
   },
   "candidate_evidence": {
-    "status": "PENDING_CURRENT_RUN_FIRST_PARTY_RECHECK",
+    "status": "PENDING_FIRST_PARTY_EVIDENCE",
     "formal_promotions": 0,
     "coverage_credit": false,
     "frontiers": [
@@ -120,16 +114,7 @@
       "Streaming-WAM",
       "HarnessPAI"
     ],
-    "prior_attempt_evidence": "diagnostic-only",
-    "streaming_wam": "CURRENT_RUN_RECHECK; gate=Official arXiv full text reports 15 Hz real-robot control on RTX 5090 with 57.3 ms streaming updates inside a 66.7 ms control budget and zero deadline misses in the reported setup. The author-linked renshaojie233/StreamingWAM repository is distinct from SJTU-DENG-Lab/Streaming-WAM; repo/license details are in NAMED_REPO_CONTENT_AUDIT. No multi-tenant serving, fleet p95/p99, or general serving abstraction is demonstrated.; see NAMED_FRONTIER_RECHECK_0200_CURRENTRUN82373f39_S20261205T175949Z.json",
-    "kercolle": "CURRENT_RUN_RECHECK; gate=Official arXiv full text confirms a GPU thread-block scheduling framework with kernel-intensity metadata and per-SM utilization counters. Reported 20.5% average / 28% maximum throughput gains are from Accel-Sim simulation; first-party GitHub repository search returned zero. Keep as CORE_SYS_CANDIDATE, but require a reproducible physical-GPU scheduler implementation and real-robot p95/p99 or fleet SLO before promotion.; see NAMED_FRONTIER_RECHECK_0200_CURRENTRUN82373f39_S20261205T175949Z.json",
-    "harnesspai": "CURRENT_RUN_RECHECK; gate=Official arXiv full text describes code-as-policy execution and between-rollout evolution, with strong LIBERO results. This is an embodied harness/runtime composition rather than a serving architecture; the earlier first-party pass found the repository but its LICENSE file returned HTTP 404. A later GitHub REST recheck was rate-limited (HTTP 403). Require measured serving/runtime throughput, reproducible deployment, failure recovery and physical p95/p99 SLO before promotion.; see NAMED_FRONTIER_RECHECK_0200_CURRENTRUN82373f39_S20261205T175949Z.json",
-    "candidate_pdf_hash_revalidation": "5/5 carried-forward hashes revalidated; current-run official PDFs added 0, pending 0; no promotion",
-    "prior_pdf_delta_revalidation": "None/None prior PDF/full-text hashes valid; no manifest mutation",
-    "paper_content_evidence": "0/None locally available candidate PDFs extracted and hash-verified; no manifest mutation",
-    "main_trunk_rate_limit_retry": "None/None retries passed; HTTP []; no coverage credit",
-    "cs_lg_only_leads": "DISCOVERY_ONLY; 24h only=0, 168h only=1673; first-party classification pending",
-    "new_official_html_leads": "See OFFICIAL_NEW_HTML_RECOVERY_0200_CURRENTRUN82373f39_S20261205T175949Z.json; unique IDs=574; current-run /abs=49/0"
+    "prior_0200_evidence": "diagnostic-only for this source checkpoint"
   },
   "manifests": {
     "paper_canonical_records": 419,
@@ -146,12 +131,11 @@
   "last_good_720h_preserved": true,
   "status": "PARTIAL_SOURCE_CENSUS_SEMANTIC_RECALL_OPEN",
   "notes": [
-    "OAI/Atom exact-window census status: 24h NOT_COVERED_ZERO_EXACT_WINDOW; 168h PASS_SOURCE_CENSUS_ONLY. Source-census-only status does not close semantic or main-trunk coverage.",
-    "Direct Atom category status: 24h INCOMPLETE; 168h PASS; observed HTTP codes: []",
-    "The rolling-24h-zero / 168h-nonzero source/timestamp anomaly condition is True; Atom 24h remains INCOMPLETE and 24h receives no coverage credit.",
-    "Official /new, /abs and HTML are first-party fallback evidence, not paired coverage: /new 5/5, /abs 49/60, HTML unique IDs 574.",
-    "Main-trunk replay passed 0/46; the remaining None paced retries returned HTTP 429. Main-trunk coverage remains open.",
-    "Five carried-forward candidate PDFs and None/None prior PDF deltas were hash-verified; 0/None local candidate PDFs had full-text extracted. No manifest mutation.",
-    "KerColle, Streaming-WAM and HarnessPAI remain unpromoted; reproduction and serving evidence gates remain open."
+    "A 24h OAI exact count of zero while 168h is nonzero is a source/timestamp anomaly; 24h remains NOT_COVERED and receives no credit.",
+    "Direct Atom 24h aggregate is INCOMPLETE; 168h direct census passed for cs.DC/cs.AR/cs.PF/cs.RO with cs.LG fallback/cross-list.",
+    "Official /new and /abs fallback timed out; HTML fallback was not attempted in the prior runtime cap.",
+    "Main-trunk replay was not attempted; reverse-/abs timed out after the Robion arXiv:2609.12075 seed returned HTTP 200.",
+    "KerColle, Streaming-WAM and HarnessPAI remain unpromoted; first-party implementation/reproduction and serving-SLO gates remain open.",
+    "SEARCHED != COVERED; no 24h/168h semantic coverage credit."
   ]
 }

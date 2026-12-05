@@ -1,12 +1,13 @@
 # Scan Status
 
-- Checkpoint: PHYSICAL_AI_SERVING_20261206_0200_CURRENTRUN82373f39_S20261205T175949Z
-- Generated: 2026-12-06T02:19:55+08:00
-- Run ID: 82373f39-44f0-8330-8fae-0beeafbb703c
-- State: CHECKPOINT_SEALED_COVERAGE_OPEN
-- 24h coverage: NOT_COVERED_ZERO_EXACT_WINDOW
-- 168h coverage: PASS_SOURCE_CENSUS_ONLY
-- OAI exact-window: 0 / 6927
-- Direct Atom: INCOMPLETE / PASS; HTTP codes []; semantic/main-trunk coverage remains open.
-- Formal promotions: 0
-- Next: retry paired OAI/Atom source census and continue first-party candidate classification.
+- Checkpoint: PHYSICAL_AI_SERVING_20261206_0226_CURRENTRUN82373f39_S20261205T182656Z
+- Generated: 2026-12-06T02:48:46+08:00
+- Source Run ID: 82373f39-44f0-8330-8fae-0beeafbb703c
+- State: PARTIAL_SOURCE_CENSUS_COVERAGE_OPEN
+- 24h coverage: NOT_COVERED_ZERO_EXACT_WINDOW (OAI exact 0; Atom INCOMPLETE)
+- 168h coverage: PASS_SOURCE_CENSUS_ONLY (OAI exact 6919 / 2707 unique; Atom 17 pages / 2890 exact / 2707 unique)
+- cs.LG 168h: 158 cross-listed; 1673 only; 30 Physical-Systems leads.
+- Official /new and /abs fallback: timed out; HTML fallback not attempted in the prior runtime cap.
+- Main-trunk replay: not attempted; reverse-/abs timed out after the Robion regression seed returned HTTP 200.
+- Formal promotions: 0. Semantic coverage and serving-evidence gates remain open.
+- Next: retry exact-window census and first-party fallback, then main-trunk/reverse-neighborhood and named candidate evidence.
