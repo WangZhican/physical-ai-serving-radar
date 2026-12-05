@@ -100,9 +100,12 @@
       "query_attempted": 0,
       "query_pass": null,
       "query_failed": null,
-      "reverse_abs_status": "IN_PROGRESS_TIMEOUT",
-      "robion_seed_http": 200,
-      "coverage_credit": false
+      "reverse_abs_status": "IN_PROGRESS_TIMEOUT_SIGTERM_AFTER_85S",
+      "robion_seed_http": null,
+      "coverage_credit": false,
+      "robion_seed_manifest_present": true,
+      "robion_seed_pdf_header_valid": true,
+      "robion_seed_status": "NOT_CHECKED_REVERSE_ABS_TIMEOUT"
     }
   },
   "candidate_evidence": {
@@ -134,8 +137,8 @@
     "A 24h OAI exact count of zero while 168h is nonzero is a source/timestamp anomaly; 24h remains NOT_COVERED and receives no credit.",
     "Direct Atom 24h aggregate is INCOMPLETE; 168h direct census passed for cs.DC/cs.AR/cs.PF/cs.RO with cs.LG fallback/cross-list.",
     "Official /new and /abs fallback timed out; HTML fallback was not attempted in the prior runtime cap.",
-    "Main-trunk replay was not attempted; reverse-/abs timed out after the Robion arXiv:2609.12075 seed returned HTTP 200.",
     "KerColle, Streaming-WAM and HarnessPAI remain unpromoted; first-party implementation/reproduction and serving-SLO gates remain open.",
-    "SEARCHED != COVERED; no 24h/168h semantic coverage credit."
+    "SEARCHED != COVERED; no 24h/168h semantic coverage credit.",
+    "Robion arXiv:2609.12075 remains a permanent regression seed: manifest entry present and PDF header valid; reverse-/abs timed out before the endpoint was checked."
   ]
 }

@@ -8,6 +8,6 @@
 - 168h coverage: PASS_SOURCE_CENSUS_ONLY (OAI exact 6919 / 2707 unique; Atom 17 pages / 2890 exact / 2707 unique)
 - cs.LG 168h: 158 cross-listed; 1673 only; 30 Physical-Systems leads.
 - Official /new and /abs fallback: timed out; HTML fallback not attempted in the prior runtime cap.
-- Main-trunk replay: not attempted; reverse-/abs timed out after the Robion regression seed returned HTTP 200.
+- Main-trunk replay: not attempted; reverse-/abs timed out before checking Robion arXiv:2609.12075; manifest entry is present and PDF header valid, but /abs was not checked.
 - Formal promotions: 0. Semantic coverage and serving-evidence gates remain open.
 - Next: retry exact-window census and first-party fallback, then main-trunk/reverse-neighborhood and named candidate evidence.
