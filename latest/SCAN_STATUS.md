@@ -1,11 +1,12 @@
 # Physical AI Serving Radar — scan status
 
-- Latest checkpoint: PHYSICAL_AI_SERVING_20261206_2331_TURN11_7b0cb5d7_S20261206T153100Z
-- Updated (Asia/Shanghai): 2026-12-06T23:51:16+08:00
-- Research status: CHECKPOINT_SEALED_COVERAGE_OPEN
-- Rolling 24h: NOT_COVERED; exact records=0; all five Atom category pages individually crossed cutoff with no errors, but aggregate remains INCOMPLETE on the zero-record guard.
-- Rolling 168h: SOURCE_CENSUS_ONLY; OAI/Atom 2441 unique IDs match. Semantic coverage remains IN_PROGRESS.
-- Main-trunk reverse-neighborhood was not executed under the latest started_at; 10-query frontier remains pending.
-- Candidate first-party evidence was not re-executed under the latest started_at; prior 2303 evidence is diagnostic-only.
-- Formal promotions: 0. Coverage credit: false.
-- Automation: enabled/expected-active; registry next_run_time 23:00 CST is the current slot, not a verified future trigger.
+- Latest checkpoint: PHYSICAL_AI_SERVING_20261207_2024_TURN11_1d25ad4b_S20261207T122426Z
+- Updated (Asia/Shanghai): 2026-12-07T20:58:46+08:00
+- Research status: EVIDENCE_STAGES_COMPLETE_COVERAGE_OPEN
+- Rolling 24h: NOT_COVERED; OAI exact=0; Atom aggregate INCOMPLETE; official fallback exact-24h IDs=0.
+- Rolling 168h: SOURCE_CENSUS_ONLY; OAI/Atom unique ID sets match at 2499. Semantic coverage remains IN_PROGRESS.
+- Main-trunk reverse-neighborhood: 22/22 passed; 0 routes remain.
+- Candidate first-party evidence: 25 candidates; /abs 25/25; /html 25/25; PDF hashes match=5; formal promotions=0.
+- Permanent Robion 2609.12075 regression: PASS; Route8 2610.05062: PARTIAL.
+- Automation: enabled/expected-active; Registry recorded this run FAILED after source/frontier evidence artifacts were produced; next future trigger 21:00 CST is scheduled but not yet verified.
+- Coverage credit: false.
