@@ -1,144 +1,70 @@
 {
-  "checkpoint_id": "PHYSICAL_AI_SERVING_20261206_0226_CURRENTRUN82373f39_S20261205T182656Z",
-  "generated_beijing": "2026-12-06T02:48:46+08:00",
-  "source_run_id": "82373f39-44f0-8330-8fae-0beeafbb703c",
-  "source_run_started_at_utc": "2026-12-05T18:26:56.429513Z",
-  "executed_by_run_id": "78267d95-6c94-8327-ab11-7b303985da95",
-  "executed_by_run_started_at_utc": "2026-12-05T18:57:33.582760Z",
-  "same_run_id_started_at_mutation_chain_utc": [
-    "2026-12-05T17:59:49.821055Z",
-    "2026-12-05T18:26:56.429513Z"
-  ],
-  "same_run_id_started_at_mutation_count": 1,
+  "checkpoint_id": "PHYSICAL_AI_SERVING_20261208_0200_TURN11_561d8d1b_S20261207T180003Z",
+  "generated_beijing": "2026-12-08T02:46:12+08:00",
   "coverage": {
     "rolling_24h": {
-      "status": "NOT_COVERED_ZERO_EXACT_WINDOW",
+      "status": "NOT_COVERED_ZERO_EXACT_WINDOW_AFTER_OFFICIAL_FALLBACK",
       "window_utc": [
-        "2026-12-04T18:26:56.429513+00:00",
-        "2026-12-05T18:26:56.429513+00:00"
+        "2026-12-06T18:00:03.064907+00:00",
+        "2026-12-07T18:00:03.064907+00:00"
       ],
-      "oai_status": "PASS",
-      "oai_pages": 2,
       "oai_exact": 0,
-      "oai_unique": 0,
-      "atom_status": "INCOMPLETE",
-      "atom_pages": 5,
-      "atom_exact": 0,
       "atom_unique": 0,
-      "per_category": {
-        "cs.DC": 0,
-        "cs.AR": 0,
-        "cs.PF": 0,
-        "cs.RO": 0,
-        "cs.LG": 0
-      },
+      "atom_aggregate_status": "INCOMPLETE",
+      "official_new_pages_pass": 5,
+      "atom_id_list_returned": 343,
+      "atom_id_list_missing": 0,
+      "exact_24h_atom_idlist_unique_ids": 0,
       "coverage_credit": false
     },
     "rolling_168h": {
-      "status": "PASS_SOURCE_CENSUS_ONLY",
+      "status": "COVERED_SOURCE_ACQUISITION_AND_MAIN_TRUNK_COLLECTION",
       "window_utc": [
-        "2026-11-28T18:26:56.429513+00:00",
-        "2026-12-05T18:26:56.429513+00:00"
+        "2026-11-30T18:00:03.064907+00:00",
+        "2026-12-07T18:00:03.064907+00:00"
       ],
-      "oai_status": "PASS",
-      "oai_pages": 9,
-      "oai_exact": 6919,
-      "oai_unique": 2707,
-      "atom_status": "PASS",
-      "atom_pages": 17,
-      "atom_exact": 2890,
-      "atom_unique": 2707,
-      "per_category": {
-        "cs.DC": 140,
-        "cs.AR": 93,
-        "cs.PF": 28,
-        "cs.RO": 798,
-        "cs.LG": 1831
-      },
-      "id_sets_equal": true,
-      "coverage_credit": false
-    },
-    "rolling_720h": {
-      "status": "LAST_GOOD_PRESERVED_NOT_REFRESHED",
-      "last_good_preserved": true
-    },
-    "cs_lg": {
-      "24h": {
-        "crosslisted": 0,
-        "only": 0,
-        "physical_systems_candidates": 0
-      },
-      "168h": {
-        "crosslisted": 158,
-        "only": 1673,
-        "physical_systems_candidates": 30
-      },
-      "status": "IN_PROGRESS",
-      "coverage_credit": false
-    },
-    "sys_first": {
-      "24h": {
-        "high_signal": 0,
-        "unclassified": 0
-      },
-      "168h": {
-        "high_signal": 431,
-        "unclassified": 413
-      },
-      "status": "IN_PROGRESS_SEMANTIC_CLASSIFICATION_OPEN",
-      "semantic_coverage": "OPEN",
-      "coverage_credit": false
-    },
-    "official_first_party": {
-      "new_status": "IN_PROGRESS_TIMEOUT",
-      "abs_status": "IN_PROGRESS_TIMEOUT",
-      "html_status": "NOT_ATTEMPTED_RUNTIME_CAP",
-      "coverage_credit": false
+      "oai_unique": 2292,
+      "atom_unique": 2292,
+      "sets_equal": true,
+      "cs_lg_unique": 1562,
+      "sys_union_unique": 845,
+      "cross_listed": 115,
+      "cs_lg_only": 1447,
+      "main_trunk_query_pass": 22,
+      "main_trunk_query_total": 22,
+      "main_trunk_unique_in_window": 188,
+      "outside_direct": 61,
+      "coverage_credit": true,
+      "semantic_review_status": "IN_PROGRESS"
     },
     "main_trunk": {
-      "query_total": 46,
-      "query_attempted": 0,
-      "query_pass": null,
-      "query_failed": null,
-      "reverse_abs_status": "IN_PROGRESS_TIMEOUT_SIGTERM_AFTER_85S",
-      "robion_seed_http": null,
-      "coverage_credit": false,
-      "robion_seed_manifest_present": true,
-      "robion_seed_pdf_header_valid": true,
-      "robion_seed_status": "NOT_CHECKED_REVERSE_ABS_TIMEOUT"
+      "status": "PASS",
+      "query_pass": 22,
+      "query_total": 22,
+      "query_failed": 0,
+      "unique_in_window_168h": 188,
+      "unique_outside_oai_and_atom_direct": 61,
+      "reconciled_artifact": "daily/2026-12-08/MAIN_TRUNK_RECONCILED_0200_TURN11_561d8d1b_S20261207T180003Z.json",
+      "coverage_semantics": "DISCOVERY_ONLY_NOT_COVERED"
     }
   },
-  "candidate_evidence": {
-    "status": "PENDING_FIRST_PARTY_EVIDENCE",
-    "formal_promotions": 0,
+  "overall": {
+    "status": "PARTIAL_24H_NOT_COVERED_168H_ACQUISITION_COVERED_SEMANTIC_REVIEW_OPEN",
+    "coverage_closed": false,
     "coverage_credit": false,
-    "frontiers": [
-      "KerColle",
-      "Streaming-WAM",
-      "HarnessPAI"
-    ],
-    "prior_0200_evidence": "diagnostic-only for this source checkpoint"
+    "formal_promotions": 0
   },
-  "manifests": {
-    "paper_canonical_records": 419,
-    "pdf_downloads": 932,
-    "pdf_valid": 919,
-    "pdf_pending": 3,
-    "pdf_invalid": 0,
-    "paper_manifest_sha256": "64e712ab30fa5c75ff93c7108c4a119d718652db0bbc4f0b62db39bdeaaba1d0",
-    "pdf_manifest_sha256": "467e625d37b94826b26723936f16356ad12187e4f6dcfee6188639b5fe2570f9"
+  "candidate_evidence": {
+    "count": 25,
+    "abs_pass": 25,
+    "html_pass": 21,
+    "pdf_hash_match": 5,
+    "repositories": 2,
+    "repository_api_pass": 2,
+    "formal_promotions": 0
   },
-  "formal_promotions": 0,
-  "cumulative_formal_promotions": 2,
-  "coverage_closed": false,
-  "last_good_720h_preserved": true,
-  "status": "PARTIAL_SOURCE_CENSUS_SEMANTIC_RECALL_OPEN",
-  "notes": [
-    "A 24h OAI exact count of zero while 168h is nonzero is a source/timestamp anomaly; 24h remains NOT_COVERED and receives no credit.",
-    "Direct Atom 24h aggregate is INCOMPLETE; 168h direct census passed for cs.DC/cs.AR/cs.PF/cs.RO with cs.LG fallback/cross-list.",
-    "Official /new and /abs fallback timed out; HTML fallback was not attempted in the prior runtime cap.",
-    "KerColle, Streaming-WAM and HarnessPAI remain unpromoted; first-party implementation/reproduction and serving-SLO gates remain open.",
-    "SEARCHED != COVERED; no 24h/168h semantic coverage credit.",
-    "Robion arXiv:2609.12075 remains a permanent regression seed: manifest entry present and PDF header valid; reverse-/abs timed out before the endpoint was checked."
-  ]
+  "regressions": {
+    "robion_2609_12075": "PASS",
+    "route8_2610_05062": "PDF_HASH_VERIFIED_FULLTEXT_RECOVERED_HTML_TIMEOUT"
+  }
 }
