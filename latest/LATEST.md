@@ -1,13 +1,13 @@
 # Physical AI Serving Radar — Latest
 
-Generated: 2026-12-08T07:19:15+08:00
-Checkpoint: PHYSICAL_AI_SERVING_20261208_0656_TURN11_861eb468_S20261207T225631Z
-Status: IN PROGRESS — 24h NOT_COVERED / 168h SOURCE PAIR DISAGREEMENT / MAIN-TRUNK RATE LIMITED
+Generated: 2026-12-08T09:17:49+08:00
+Checkpoint: PHYSICAL_AI_SERVING_20261208_0859_TURN11_1e8add9b_S20261208T005951Z
+Status: IN PROGRESS — 24h NOT_COVERED_ZERO_EXACT / 168h SEMANTIC COVERAGE OPEN / MAIN-TRUNK DISCOVERY ONLY
 
-- 24h exact-window: OAI and Atom exact=0; official /new 5/5 pages, Atom id_list 0/343 due HTTP 429. No coverage credit.
-- 168h: OAI 2167 unique versus Atom 999 unique; cs.LG page-2 HTTP 429. Not covered.
-- Main trunk: 1/22 passed, 0 HTTP 429 errors; retry after cooldown.
-- Candidates: 25 /abs, 17 HTML, 5 PDF hash matches, 2 repository API checks; 0 promotions.
+- 24h exact-window: OAI exact=0; direct Atom first pages for all five categories returned HTTP 200, but aggregate status remained INCOMPLETE with 0 exact IDs; official /new 5/5 pages and Atom id_list 343/343, but 0 exact-24h IDs. NOT_COVERED.
+- 168h: OAI and Atom each returned 2120 unique IDs with equal sets; semantic/reverse-neighborhood coverage remains open.
+- Main trunk: 20/22 passed; 165 in-window results and 48 outside-direct candidates; discovery only, no coverage credit.
+- Candidates: 25 /abs, 25 HTML, 5 PDF hash matches, 2 repository API checks; 0 promotions.
 - Robion regression PASS; Route8 full text revalidated=False.
 - Manifests unchanged: 419 papers; 954 PDF records, 941 valid, 2 pending, 0 invalid.
 
