@@ -1,63 +1,63 @@
 {
-  "checkpoint_id": "PHYSICAL_AI_SERVING_20261208_0859_TURN11_1e8add9b_S20261208T005951Z",
-  "generated_beijing": "2026-12-08T09:17:49+08:00",
+  "checkpoint_id": "PHYSICAL_AI_SERVING_20261208_1902_TURN11_6efc5fc1_S20261208T110253Z",
+  "generated_beijing": "2026-12-08T19:47:12+08:00",
   "coverage": {
     "rolling_24h": {
-      "status": "NOT_COVERED_ZERO_EXACT_WINDOW_AFTER_FIRST_PARTY_FALLBACK",
+      "status": "IN_PROGRESS_SEMANTIC_COVERAGE_OPEN_AFTER_DIRECT_SOURCE_PAIR_PASS",
       "window_utc": [
-        "2026-12-07T00:59:51.742287+00:00",
-        "2026-12-08T00:59:51.742287+00:00"
+        "2026-12-07T11:02:53.350967+00:00",
+        "2026-12-08T11:02:53.350967+00:00"
       ],
-      "oai_exact": 0,
-      "atom_unique": 0,
+      "oai_exact": 705,
+      "atom_unique": 274,
       "official_new_pages_pass": 5,
-      "official_new_listed_unique_ids": 329,
-      "atom_id_list_requested": 343,
-      "atom_id_list_returned": 343,
+      "official_new_listed_unique_ids": 841,
+      "atom_id_list_requested": 903,
+      "atom_id_list_returned": 903,
       "atom_id_list_missing": 0,
-      "exact_24h_atom_idlist_unique_ids": 0,
+      "exact_24h_atom_idlist_unique_ids": 192,
       "coverage_credit": false
     },
     "rolling_168h": {
       "status": "IN_PROGRESS_SEMANTIC_COVERAGE_OPEN_AFTER_DIRECT_SOURCE_PAIR_PASS",
       "window_utc": [
-        "2026-12-01T00:59:51.742287+00:00",
-        "2026-12-08T00:59:51.742287+00:00"
+        "2026-12-01T11:02:53.350967+00:00",
+        "2026-12-08T11:02:53.350967+00:00"
       ],
-      "oai_exact": 5533,
-      "oai_unique": 2120,
-      "atom_unique": 2120,
+      "oai_exact": 7770,
+      "oai_unique": 3056,
+      "atom_unique": 3056,
       "sets_equal": true,
-      "cs_lg_unique": 1428,
-      "sys_union_unique": 799,
-      "cross_listed": 107,
-      "cs_lg_only": 1321,
+      "cs_lg_unique": 2125,
+      "sys_union_unique": 1096,
+      "cross_listed": 165,
+      "cs_lg_only": 1960,
       "atom_cs_lg_errors": [],
       "coverage_credit": false
     },
     "main_trunk": {
-      "status": "IN_PROGRESS_RATE_LIMITED",
-      "query_pass": 20,
+      "status": "PASS_DISCOVERY_ONLY_NOT_COVERED",
+      "query_pass": 22,
       "query_total": 22,
-      "query_failed": 2,
-      "http_429_count": 2,
+      "query_failed": 0,
+      "http_429_count": 0,
       "unique_in_window_168h": 165,
       "outside_direct": 48,
       "coverage_credit": false
     }
   },
   "overall": {
-    "status": "IN_PROGRESS_24H_ZERO_EXACT_168H_SEMANTIC_OPEN",
+    "status": "IN_PROGRESS_24H_AND_168H_SEMANTIC_COVERAGE_OPEN",
     "coverage_closed": false,
     "coverage_credit": false,
     "formal_promotions": 0
   },
   "candidate_evidence": {
-    "count": 25,
-    "abs_pass": 25,
-    "html_pass": 25,
-    "html_failed": 0,
-    "pdf_hash_match": 5,
+    "count": 67,
+    "abs_pass": 59,
+    "html_pass": 60,
+    "html_failed": 7,
+    "pdf_hash_match": 11,
     "repositories": 2,
     "repository_api_pass": 2,
     "formal_promotions": 0

@@ -1,12 +1,12 @@
 # Physical AI Serving Radar — Scan Status
 
-Checkpoint: PHYSICAL_AI_SERVING_20261208_0859_TURN11_1e8add9b_S20261208T005951Z
-Generated: 2026-12-08T09:17:49+08:00
+Checkpoint: PHYSICAL_AI_SERVING_20261208_1902_TURN11_6efc5fc1_S20261208T110253Z
+Generated: 2026-12-08T19:47:12+08:00
 Automation lifecycle: ENABLED / EXPECTED-ACTIVE
 
-- 24h: NOT_COVERED_ZERO_EXACT_WINDOW_AFTER_FIRST_PARTY_FALLBACK.
+- 24h: IN_PROGRESS_SEMANTIC_COVERAGE_OPEN_AFTER_DIRECT_SOURCE_PAIR_PASS.
 - 168h: IN_PROGRESS_SEMANTIC_COVERAGE_OPEN_AFTER_DIRECT_SOURCE_PAIR_PASS; direct source sets match, semantic review remains open.
-- Main trunk: IN_PROGRESS_RATE_LIMITED (20/22; 2 HTTP 429; 165 in-window; 48 outside-direct candidates).
-- Candidate evidence: 25 /abs, 25 HTML, 5 PDF hash matches, 2 repositories; 0 promotions.
+- Main trunk: PASS_DISCOVERY_ONLY_NOT_COVERED (22/22; 0 HTTP 429; 165 in-window; 48 outside-direct candidates).
+- Candidate evidence: 67 candidates; /abs 59, HTML 60, 11 PDF hash matches, 2 repositories; named StreamingWAM 2610.15585 remains separate; 0 promotions.
 - Robion 2609.12075: PASS. Route8 2610.05062: PARTIAL.
 - Coverage closed: false. Coverage credit: false.
