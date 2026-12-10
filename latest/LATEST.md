@@ -1,7 +1,7 @@
 # Physical AI Serving Radar
 
 Latest checkpoint: PHYSICAL_AI_SERVING_20261211_0627_TURN11_64107489_S20261210T222718Z
-Generated: 2026-12-11 06:49 CST
+Generated: 2026-12-11 06:51 CST
 Heartbeat: 0403
 Status: PARTIAL / COVERAGE OPEN / PUBLIC_SYNC_VERIFIED
 
@@ -14,4 +14,4 @@ Status: PARTIAL / COVERAGE OPEN / PUBLIC_SYNC_VERIFIED
 - Candidate evidence: 14 official /abs checks, 12 /html checks, 6 existing PDF hashes; four priority candidates remain watch-only.
 - Recall regression: Robion arXiv:2609.12075 PASS; Route8 arXiv:2610.05062 PDF/fulltext evidence PASS, manifest linkage pending.
 - Formal promotions: 0. Semantic coverage credit: 0. Paper/PDF manifests unchanged.
-- Public sync: heartbeat commit 951fbbc5d50f2825f5871876ce7198c5396255d0 was pushed and independently matched over HTTPS and SSH. The status-seal commit is being finalized; final master SHA is recorded in the private canonical checkpoint.
+- Public sync: heartbeat commit 951fbbc5d50f2825f5871876ce7198c5396255d0 and status-seal commit df9876d8ff9a3bd5e42a492186f4186746da8fe4 were pushed and independently matched over HTTPS and SSH. This status update records the verified publication state; the final master SHA is recorded in the private canonical checkpoint.

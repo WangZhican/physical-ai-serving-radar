@@ -1,6 +1,6 @@
 # Physical AI + Multimodal Serving Radar
 
-Last updated: 2026-12-11 06:49 CST (checkpoint 0627; heartbeat 0403; heartbeat commit verified; status-seal commit in progress)
+Last updated: 2026-12-11 06:51 CST (checkpoint 0627; heartbeat 0403; public sync verified)
 
 > SYS-first research radar for two closely related but independently organized tracks: **Physical AI Serving** and **Multimodal / Omni Efficient Serving**.
 

@@ -1,7 +1,7 @@
 # Physical AI Serving Radar — Scan Status
 
 Checkpoint: PHYSICAL_AI_SERVING_20261211_0627_TURN11_64107489_S20261210T222718Z
-Generated: 2026-12-11 06:49 CST
+Generated: 2026-12-11 06:51 CST
 Public heartbeat: 0403
 Status: PARTIAL / COVERAGE OPEN / PUBLIC_SYNC_VERIFIED
 
@@ -33,4 +33,4 @@ All five source categories (cs.DC, cs.AR, cs.PF, cs.RO, cs.LG) completed direct/
 - Rolling 168h semantic coverage: IN_PROGRESS; source census does not grant coverage credit.
 - Formal promotions: 0; coverage credit: 0.
 - Paper Manifest: 419 entries. PDF Manifest: 954 entries. Neither was modified.
-- Public sync: heartbeat commit 951fbbc5d50f2825f5871876ce7198c5396255d0 independently verified over HTTPS and SSH; status-seal commit is being finalized.
+- Public sync: heartbeat commit 951fbbc5d50f2825f5871876ce7198c5396255d0 and status-seal commit df9876d8ff9a3bd5e42a492186f4186746da8fe4 were independently verified over HTTPS and SSH; this status update records the verified publication state.
