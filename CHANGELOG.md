@@ -1655,3 +1655,14 @@ Public sync read-back verified for PHYSICAL_AI_SERVING_20261109_1516: scan and s
 - Main-trunk reverse-neighborhood queries passed 9/34 primary and 0/12 expansion; 37 queries were failed/incomplete, mainly HTTP 429/timeouts.
 - Added public watchlist evidence for Superfluid (arXiv:2611.17753), a CORE_SYS candidate with author-linked Apache-2.0 implementation. It is not formally promoted; documentation/code durability divergence, session-restart validation, p95/p99, Physical-AI workload and independent reproduction remain open.
 - H2E (arXiv:2611.16246) remains ALG_INSPIRATION / WATCH_ONLY. Public curated index remains 392; private manifests and PDFs are not published. Zero formal promotions; coverage remains open.
+
+## 2026-12-11 — Physical AI Serving heartbeat 0404
+
+- Generated: 2026-12-11 08:53 CST
+- Checkpoint: PHYSICAL_AI_SERVING_20261211_0829_TURN11_e7f75701_S20261211T002942Z
+- Source census: 24h OAI/Atom 0/0 (NOT_COVERED); 168h OAI 6,814 exact / 2,733 unique and Atom 2,733, exact ID sets match.
+- Official fallback: /new 5/5; Atom id_list 384/384; exact-24h IDs remain zero.
+- Discovery: main-trunk 22-query 16/22 (6 failed); reverse-neighborhood 16/22 (6 HTTP 429); main-trunk 46-query 6/46.
+- Evidence: 14 candidates /abs 14/14, /html 12/14, 6 PDF hashes; four priority candidates remain watch-only. GitHub API 3/3; README 2/3 with one timeout. Robion PASS; Route8 manifest linkage pending.
+- Formal promotions: 0; coverage credit: 0; manifests unchanged. Two PDF retries remain gated until 2026-12-13 CST.
+- Publication: heartbeat 0404 commit and independent remote verification pending.
