@@ -1666,3 +1666,14 @@ Public sync read-back verified for PHYSICAL_AI_SERVING_20261109_1516: scan and s
 - Evidence: 14 candidates /abs 14/14, /html 12/14, 6 PDF hashes; four priority candidates remain watch-only. GitHub API 3/3; README 2/3 with one timeout. Robion PASS; Route8 manifest linkage pending.
 - Formal promotions: 0; coverage credit: 0; manifests unchanged. Two PDF retries remain gated until 2026-12-13 CST.
 - Publication: heartbeat commit a0c669424dad583d690f8fe9fd7193572b60fdc4 independently verified over HTTPS and SSH; status-seal commit is being published. Final master SHA is recorded in the private canonical checkpoint.
+
+## 2026-12-11 — Physical AI Serving heartbeat 0405
+
+- Generated: 2026-12-11 09:57 CST
+- Checkpoint: PHYSICAL_AI_SERVING_20261211_0900_TURN11_d20b605f_S20261211T005726Z
+- Source census: 24h OAI/Atom 0/0 (NOT_COVERED); 168h OAI 6,803 exact / 2,728 unique and Atom 2,728, exact ID sets match.
+- Official fallback: /new 5/5; Atom id_list 384/384; exact-24h IDs remain zero.
+- Discovery: main-trunk 22-query 22/22 (191 IDs; 53 outside direct); reverse-neighborhood 22/22 (191 IDs; 53 outside direct); main-trunk 46-query 46/46 (376 IDs; 172 outside direct).
+- Evidence: 14 candidates /abs 14/14, /html 12/14, 6 PDF hashes; four priority candidates remain watch-only. GitHub API 3/3; README 3/3 after targeted retry. Robion PASS; Route8 manifest linkage pending.
+- Formal promotions: 0; coverage credit: 0; manifests unchanged. Two PDF retries remain gated until 2026-12-13 CST.
+- Publication: heartbeat 0405 commit and independent remote verification pending.
