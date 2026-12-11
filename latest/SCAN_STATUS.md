@@ -3,7 +3,7 @@
 Checkpoint: PHYSICAL_AI_SERVING_20261211_0829_TURN11_e7f75701_S20261211T002942Z
 Generated: 2026-12-11 08:53 CST
 Public heartbeat: 0404
-Status: PARTIAL / COVERAGE OPEN / PUBLIC_SYNC_PENDING
+Status: PARTIAL / COVERAGE OPEN / PUBLIC_SYNC_VERIFIED
 
 ## Source census
 
@@ -33,4 +33,4 @@ All five source categories (cs.DC, cs.AR, cs.PF, cs.RO, cs.LG) completed direct/
 - Rolling 168h semantic coverage: IN_PROGRESS; source census does not grant coverage credit.
 - Formal promotions: 0; coverage credit: 0.
 - Paper Manifest: 419 entries. PDF Manifest: 954 entries. Neither was modified.
-- Public sync: heartbeat 0404 is being published; remote verification pending.
+- Public sync: heartbeat commit a0c669424dad583d690f8fe9fd7193572b60fdc4 independently verified over HTTPS and SSH; status-seal commit is being published. Final master SHA is recorded in the private canonical checkpoint.

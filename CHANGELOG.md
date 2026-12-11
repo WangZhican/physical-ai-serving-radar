@@ -1665,4 +1665,4 @@ Public sync read-back verified for PHYSICAL_AI_SERVING_20261109_1516: scan and s
 - Discovery: main-trunk 22-query 16/22 (6 failed); reverse-neighborhood 16/22 (6 HTTP 429); main-trunk 46-query 6/46.
 - Evidence: 14 candidates /abs 14/14, /html 12/14, 6 PDF hashes; four priority candidates remain watch-only. GitHub API 3/3; README 2/3 with one timeout. Robion PASS; Route8 manifest linkage pending.
 - Formal promotions: 0; coverage credit: 0; manifests unchanged. Two PDF retries remain gated until 2026-12-13 CST.
-- Publication: heartbeat 0404 commit and independent remote verification pending.
+- Publication: heartbeat commit a0c669424dad583d690f8fe9fd7193572b60fdc4 independently verified over HTTPS and SSH; status-seal commit is being published. Final master SHA is recorded in the private canonical checkpoint.
